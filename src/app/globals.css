@@ -124,3 +124,92 @@ body {
   .directory-shell { grid-template-columns: 11rem minmax(0, 1fr) 12rem; }
   .directory-aside { display: flex; }
 }
+
+body {
+  background:
+    radial-gradient(ellipse at 92% 38%, #1261b6 0%, transparent 26%),
+    radial-gradient(ellipse at 10% 72%, #083b91 0%, transparent 29%),
+    linear-gradient(145deg, #072458 0%, #04102e 42%, #082d68 100%);
+  background-attachment: fixed;
+}
+
+.glass-top {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.5rem, 2vw, 2rem);
+  padding: .5rem clamp(.7rem, 3vw, 2.5rem);
+  background: linear-gradient(165deg, #146ab6, #062558 46%, #071535);
+  border-bottom: 1px solid #4ed1ff;
+  box-shadow: 0 2px 16px #20a2ff66;
+}
+
+.glass-brand { font-size: clamp(.95rem, 2vw, 1.35rem); font-weight: 850; white-space: nowrap; }
+.glass-brand span { color: #7ae7ff; text-shadow: 0 0 12px #23aaff; }
+.glass-search { display: flex; max-width: 36rem; width: 100%; justify-self: center; }
+.glass-search input, .glass-search button {
+  background: #0a3062;
+  border: 1px solid #4a9dd4;
+  padding: .42rem .7rem;
+}
+.glass-search input { min-width: 0; flex: 1; border-radius: .6rem 0 0 .6rem; }
+.glass-search button { border-radius: 0 .6rem .6rem 0; cursor: pointer; }
+.directory-shell { gap: .65rem; }
+.live-panel {
+  background: radial-gradient(ellipse at 82% 0, #1461a7aa, transparent 44%), linear-gradient(155deg, #103974, #071a45 60%, #0b3870);
+  border-color: #5ac0ff;
+  box-shadow: inset 0 1px 8px #49bfff66, 0 8px 20px #010a25aa, 0 0 12px #1f9aff42;
+}
+.directory-nav a { border-bottom: 1px solid #5096d53a; }
+.directory-title { font-size: clamp(1.65rem, 3vw, 2.65rem); font-weight: 850; line-height: 1.08; }
+.directory-intro { margin-top: .35rem; color: #d2e8ff; }
+.platform-tabs { display: grid; gap: .45rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.live-chip { box-shadow: inset 0 1px 4px #70ccff55; }
+.live-chip[aria-pressed="true"] { background: linear-gradient(#0c78be, #04bbdf); box-shadow: inset 0 0 12px #a9ffff65, 0 0 12px #00c6ff66; }
+.room-grid { display: grid; gap: .65rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.live-room {
+  border-color: #74bfff;
+  box-shadow: inset 0 -2px 9px #27a8ff66, 0 4px 10px #020f34;
+  background: linear-gradient(#125193, #062955);
+}
+.live-room img { display: block; height: auto; }
+.room-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; padding: .15rem .75rem .55rem; font-size: .72rem; }
+.room-meta b { background: #056247; color: #b1ffdc; border-radius: 1rem; padding: .04rem .35rem; }
+.room-art {
+  aspect-ratio: 16/9;
+  background: radial-gradient(circle at 55% 43%, #96f5ff, #035cbb 20%, transparent 47%),
+    repeating-radial-gradient(ellipse at 50% 110%, #07458a 4%, #57dcff 10%, #071443 14%, #073d93 21%);
+}
+.room-art-1,.room-art-3 { filter: hue-rotate(33deg); }
+.room-art-2,.room-art-5 { filter: hue-rotate(-26deg); }
+.room-art-3,.room-art-4,.room-art-5 { transform: scaleX(-1); }
+.room-preview-caption { height: 2.3rem; }
+.directory-editorial { line-height: 1.6; }
+.directory-editorial h2 { font-size: 1.6rem; font-weight: 800; }
+.directory-editorial p + p { margin-top: .75rem; }
+.glass-orb {
+  position: relative;
+  aspect-ratio: 1;
+  margin: 1.2rem 0 .5rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 24%, #e2fdff, #45d5ff 9%, #0366c8 26%, #062069 51%, #008bdd 72%, #82efff 76%, #073372 83%);
+  box-shadow: 0 0 24px #1cc8ff99, inset -8px -7px 25px #13d7ff;
+}
+.glass-orb i,.glass-orb b {
+  position: absolute;
+  inset: 28% -9%;
+  border: 3px solid #72dbff;
+  border-radius: 50%;
+  transform: rotate(-33deg);
+  box-shadow: 0 0 12px #16baff, inset 0 0 8px #16baff;
+}
+.glass-orb b { transform: rotate(33deg); }
+@media (max-width: 650px) {
+  .glass-top { grid-template-columns: 1fr auto; }
+  .glass-search { grid-column: 1 / -1; grid-row: 2; }
+  .platform-tabs,.room-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .glass-orb { display: none; }
+}

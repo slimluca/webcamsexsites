@@ -1,64 +1,17 @@
 import LiveDirectory from "@/components/LiveDirectory";
 import Link from "next/link";
-import { affiliateSites } from "@/lib/affiliates";
 import { categories } from "@/lib/categories";
-import SiteCard from "@/components/SiteCard";
 import AffiliateCta from "@/components/AffiliateCta";
 
 export default function HomePage() {
   return (
     <div className="space-y-14">
-      <LiveDirectory />
-      <section className="relative overflow-hidden rounded-3xl border border-card-border bg-gradient-to-br from-card via-background to-accent-soft px-6 py-12 sm:px-10">
-        <div className="relative z-10 max-w-2xl">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent">
-            Updated for 2026 · 18+
-          </p>
-          <h1 className="mb-4 text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">
-            Best Webcam Sex Sites — Honest Reviews
-          </h1>
-          <p className="mb-8 text-base leading-relaxed text-muted sm:text-lg">
-            Compare top live cam platforms side by side. Free public rooms,
-            private shows, token systems, and which sites actually convert for
-            real users.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <Link
-              href="/best-webcam-sites"
-              className="rounded-xl bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-hover"
-            >
-              See top ranked sites
-            </Link>
-            <Link
-              href="/free-webcam-sex-sites"
-              className="rounded-xl border border-card-border px-6 py-3 text-sm font-semibold transition hover:border-zinc-500"
-            >
-              Free webcam sites
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="mb-6 flex items-end justify-between gap-4">
-          <div>
-            <h2 className="text-2xl font-bold">Top rated platforms</h2>
-            <p className="mt-1 text-sm text-muted">
-              Ranked by variety, free content, reliability, and user experience.
-            </p>
-          </div>
-          <Link
-            href="/best-webcam-sites"
-            className="hidden text-sm font-medium text-accent sm:inline"
-          >
-            Full ranking →
-          </Link>
-        </div>
-        <div className="grid gap-5 md:grid-cols-3">
-          {affiliateSites.map((site, i) => (
-            <SiteCard key={site.id} site={site} rank={i + 1} />
-          ))}
-        </div>
+      <LiveDirectory home />
+      <section className="live-panel directory-editorial">
+        <h2>Explore the directory</h2>
+        <p>Use the platform tabs to browse live rooms from the services you already know or compare the listings available across the directory. Each card shows the provider alongside the channel name so you can see where a link will take you. Availability changes as creators start and finish streaming.</p>
+        <p>When you have a channel in mind, enter its name in the search box. If you prefer to browse, start with the category menu or choose a tag from the live listings. Tags come from the providers and can vary from one platform to another. If a filter comes back empty, try another platform or clear the filter to see what is online.</p>
+        <p>The comparison guides below explain how the platforms differ, including how their public rooms and account options work. Some rooms may be unavailable in your location, and each platform sets its own access rules. Start with a category if you want to narrow the directory, or open the platform guides if you want to compare services before choosing a room.</p>
       </section>
 
       <section>

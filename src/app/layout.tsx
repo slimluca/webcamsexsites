@@ -41,10 +41,11 @@ export default function RootLayout({
           </nav>
           <main className="min-w-0 min-h-[70vh]">{children}</main>
           <aside className="directory-nav directory-aside live-panel" aria-label="Platform guides">
-            <strong>Platform guides</strong>
+            <strong>Browse platforms</strong>
             <Link href="/chaturbate-review">Chaturbate</Link>
             <Link href="/bongacams-review">BongaCams</Link>
             <Link href="/cams">LiveJasmin listings</Link>
+            <div className="glass-orb" aria-hidden="true"><i /><b /></div>
           </aside>
         </div>
         <Footer />

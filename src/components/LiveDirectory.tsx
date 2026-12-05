@@ -3,14 +3,14 @@
 import { useEffect, useState } from "react";
 import { providers, type Feed, type Provider } from "@/lib/live";
 
-export default function LiveDirectory({ category = "" }: { category?: string }) {
+export default function LiveDirectory({ category = "", home = false }: { category?: string; home?: boolean }) {
   const [allowed, setAllowed] = useState(false);
   const [feeds, setFeeds] = useState<Feed[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [provider, setProvider] = useState<Provider | "All">("All");
   const [tag, setTag] = useState("");
   const [search, setSearch] = useState("");
-  const [limit, setLimit] = useState(24);
+  const [limit, setLimit] = useState(6);
   const [page, setPage] = useState(0);
 
   useEffect(() => {
@@ -18,9 +18,15 @@ export default function LiveDirectory({ category = "" }: { category?: string }) 
       try { setAllowed(localStorage.getItem("wss_age_ok") === "1"); }
       catch { setAllowed(false); }
     };
-    sync();
+    const frame = requestAnimationFrame(() => {
+      sync();
+      setSearch(new URLSearchParams(window.location.search).get("q") ?? "");
+    });
     window.addEventListener("wss-age-confirmed", sync);
-    return () => window.removeEventListener("wss-age-confirmed", sync);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("wss-age-confirmed", sync);
+    };
   }, []);
   useEffect(() => {
     if (!allowed) return;
@@ -46,17 +52,18 @@ export default function LiveDirectory({ category = "" }: { category?: string }) 
   const availableTags = [...new Set(visibleFeeds.flatMap(feed => feed.rooms.flatMap(room => room.tags)))].sort();
   return (
     <section className="live-panel space-y-4" aria-labelledby="live-title">
-      <h2 id="live-title" className="text-2xl font-bold">Live directory</h2>
-      <div className="flex flex-wrap gap-2" aria-label="Platforms">
+      {home ? <h1 id="live-title" className="directory-title">Discover live creators</h1> : <h2 id="live-title" className="directory-title">Live directory</h2>}
+      <p className="directory-intro">Browse live channels by platform, category or name.</p>
+      <div className="platform-tabs" aria-label="Platforms">
         {(["All", ...providers] as const).map(name => (
           <button type="button" key={name} aria-pressed={provider === name} className="live-chip" onClick={() => {
-            setProvider(name); setTag(""); setLimit(24);
+            setProvider(name); setTag(""); setLimit(6);
           }}>{name}</button>
         ))}
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
-        <label>Search by name<input className="live-input" type="search" value={search} onChange={event => { setSearch(event.target.value); setLimit(24); }} /></label>
-        <label>Provider tags<select className="live-input" value={tag} onChange={event => { setTag(event.target.value); setLimit(24); }}>
+        <label>Search by name<input className="live-input" type="search" value={search} onChange={event => { setSearch(event.target.value); setLimit(6); }} /></label>
+        <label>Provider tags<select className="live-input" value={tag} onChange={event => { setTag(event.target.value); setLimit(6); }}>
           <option value="">All tags</option>
           {availableTags.map(value => <option key={value} value={value}>{value}</option>)}
         </select></label>
@@ -68,7 +75,13 @@ export default function LiveDirectory({ category = "" }: { category?: string }) 
         <p key={feed.provider} role="status">{feed.provider} is currently unavailable.</p>
       ))}
       {feeds && !rooms.length && visibleFeeds.some(feed => feed.status === "ok") && <p>No matching rooms in this batch.</p>}
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      <div className="room-grid">
+        {!feeds && !failed && Array.from({ length: 6 }, (_, index) => (
+          <div className="live-room room-preview" key={index} aria-hidden="true">
+            <div className={`room-art room-art-${index}`} />
+            <div className="room-preview-caption" />
+          </div>
+        ))}
         {rooms.slice(0, limit).map(room => (
           <a key={room.provider + room.url} href={room.url} target="_blank" rel="sponsored noopener noreferrer" className="live-room">
             {room.image && (
@@ -77,16 +90,16 @@ export default function LiveDirectory({ category = "" }: { category?: string }) 
               <img src={room.image} alt="" width={320} height={180} loading="lazy" referrerPolicy="no-referrer" />
             )}
             <span className="block truncate px-3 pt-2 font-semibold">{room.name}</span>
-            <span className="block px-3 pb-3 text-sm text-muted">{room.provider}</span>
+            <span className="room-meta"><b>● LIVE</b> {room.provider}</span>
           </a>
         ))}
       </div>
-      {rooms.length > limit && <button type="button" className="live-chip" onClick={() => setLimit(limit + 24)}>Show more</button>}
+      {rooms.length > limit && <button type="button" className="live-chip" onClick={() => setLimit(limit + 6)}>Show more</button>}
       {feeds?.some(feed => feed.provider === "Chaturbate" && feed.status === "ok") && provider !== "BongaCams" && provider !== "LiveJasmin" && (
         <div className="flex flex-wrap gap-2">
           {page > 0 && <button type="button" className="live-chip" onClick={() => { setFeeds(null); setPage(page - 1); }}>Previous Chaturbate batch</button>}
           {page < 20 && (feeds.find(feed => feed.provider === "Chaturbate")?.rooms.length ?? 0) >= 100 &&
-            <button type="button" className="live-chip" onClick={() => { setFeeds(null); setTag(""); setLimit(24); setPage(page + 1); }}>Next Chaturbate batch</button>}
+            <button type="button" className="live-chip" onClick={() => { setFeeds(null); setTag(""); setLimit(6); setPage(page + 1); }}>Next Chaturbate batch</button>}
         </div>
       )}
     </section>
