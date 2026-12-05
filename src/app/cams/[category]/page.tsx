@@ -51,16 +51,25 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="space-y-3 text-sm leading-relaxed text-muted">
-        <h2 className="text-xl font-bold text-foreground">
-          Finding {cat.name.toLowerCase()} shows
-        </h2>
-        <p>
-          Use each platform&apos;s tag and search filters for &quot;{cat.name}
-          &quot;. Public rooms are free; tip or go private only if you want more
-          control. Always confirm you are on an 18+ verified platform.
-        </p>
+      <section className="space-y-4 text-sm leading-relaxed text-muted">
+        {cat.body.map((paragraph, i) => (
+          <p key={i}>{paragraph}</p>
+        ))}
       </section>
+
+      {cat.faqs && cat.faqs.length > 0 && (
+        <section className="space-y-4">
+          <h2 className="text-xl font-bold text-foreground">Frequently asked questions</h2>
+          <div className="space-y-4">
+            {cat.faqs.map((faq, i) => (
+              <div key={i} className="rounded-xl border border-card-border bg-card p-4">
+                <h3 className="mb-2 font-semibold text-foreground">{faq.q}</h3>
+                <p className="text-sm text-muted">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </article>
   );
 }

@@ -3,7 +3,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Affiliate Disclosure",
-  description: "How WebcamSexSites.com earns commissions from affiliate links.",
+  description: "How WebcamSexSites.com earns commissions from affiliate links to live cam platforms.",
   path: "/affiliate-disclosure",
 });
 
@@ -14,15 +14,16 @@ export default function DisclosurePage() {
         Affiliate Disclosure
       </h1>
       <p>
-        WebcamSexSites.com participates in affiliate programs including (but not
-        limited to) programs operated by major live cam platforms. If you click
-        a link and register or spend, we may earn a commission at no extra cost
-        to you.
+        WebcamSexSites.com participates in affiliate programmes operated by major live cam platforms, including Chaturbate, BongaCams, and others. If you click an affiliate link and then register or spend money on the destination site, we may earn a commission. This costs you nothing extra.
       </p>
       <p>
-        Rankings and reviews are editorial. Affiliate relationships do not
-        guarantee higher placement. Always do your own research before spending
-        money on any platform.
+        Rankings, reviews, and editorial text are written independently. Affiliate relationships do not buy higher placement or influence scores. We only recommend platforms that require models to be 18 or older.
+      </p>
+      <p>
+        Always do your own research and check current pricing, terms, and refund policies directly on the platform before spending money. Affiliate links are clearly marked and redirect through our tracking paths.
+      </p>
+      <p>
+        For questions about this disclosure, use the contact method listed in our Privacy Policy.
       </p>
     </article>
   );
