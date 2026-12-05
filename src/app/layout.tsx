@@ -34,10 +34,10 @@ export default function RootLayout({
         <div className="directory-shell">
           <nav aria-label="Directory" className="directory-nav live-panel">
             <Link href="/">Home</Link>
-            <Link href="/cams">Live now &amp; categories</Link>
+            <Link href="/cams">Browse live</Link>
             <Link href="/cams/hd">HD</Link>
             <Link href="/cams/new">New</Link>
-            <Link href="/best-webcam-sites">Compare platforms</Link>
+            <Link href="/best-webcam-sites">Site guides</Link>
           </nav>
           <main className="min-w-0 min-h-[70vh]">{children}</main>
           <aside className="directory-nav directory-aside live-panel" aria-label="Platform guides">
@@ -45,7 +45,6 @@ export default function RootLayout({
             <Link href="/chaturbate-review">Chaturbate</Link>
             <Link href="/bongacams-review">BongaCams</Link>
             <Link href="/cams">LiveJasmin listings</Link>
-            <div className="glass-orb" aria-hidden="true"><i /><b /></div>
           </aside>
         </div>
         <Footer />
