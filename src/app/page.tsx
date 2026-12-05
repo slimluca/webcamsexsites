@@ -1,3 +1,4 @@
+import LiveDirectory from "@/components/LiveDirectory";
 import Link from "next/link";
 import { affiliateSites } from "@/lib/affiliates";
 import { categories } from "@/lib/categories";
@@ -7,6 +8,7 @@ import AffiliateCta from "@/components/AffiliateCta";
 export default function HomePage() {
   return (
     <div className="space-y-14">
+      <LiveDirectory />
       <section className="relative overflow-hidden rounded-3xl border border-card-border bg-gradient-to-br from-card via-background to-accent-soft px-6 py-12 sm:px-10">
         <div className="relative z-10 max-w-2xl">
           <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent">

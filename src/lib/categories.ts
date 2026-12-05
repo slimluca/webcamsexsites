@@ -4,6 +4,8 @@ export type Category = {
   title: string;
   description: string;
   keywords: string[];
+  draft?: boolean;
+  editorial?: string[];
 };
 
 export const categories: Category[] = [
@@ -75,6 +77,15 @@ export const categories: Category[] = [
       "african live cams",
     ],
   },
+  ...[
+    ["women", "Women"], ["men", "Men"], ["group", "Groups"], ["gay", "Gay"],
+    ["lesbian", "Lesbian"], ["hot-flirt", "Hot Flirt"], ["soul-mate", "Soul Mate"],
+    ["hd", "HD"], ["new", "New"],
+  ].map(([slug, name]) => ({
+    slug, name, title: `${name} Live Cams`,
+    description: `Browse ${name.toLowerCase()} listings across participating platforms.`,
+    keywords: [], draft: true,
+  })),
 ];
 
 export function getCategoryBySlug(slug: string) {

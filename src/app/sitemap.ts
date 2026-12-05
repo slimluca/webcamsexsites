@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === "" || path === "/best-webcam-sites" ? 1 : 0.8,
   }));
 
-  const categoryEntries: MetadataRoute.Sitemap = categories.map((c) => ({
+  const categoryEntries: MetadataRoute.Sitemap = categories.filter((category) => !category.draft).map((c) => ({
     url: `${siteUrl}/cams/${c.slug}`,
     lastModified,
     changeFrequency: "weekly",

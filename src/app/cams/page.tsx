@@ -1,3 +1,4 @@
+import LiveDirectory from "@/components/LiveDirectory";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { categories } from "@/lib/categories";
@@ -19,6 +20,7 @@ export default function CamsIndexPage() {
           Choose a niche to see recommended platforms and free live options.
         </p>
       </header>
+      <LiveDirectory />
       <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
         {categories.map((cat) => (
           <Link
