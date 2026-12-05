@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/livejasmin-review",
     "/chaturbate-vs-bongacams",
     "/cams",
+    "/become-a-model",
     "/privacy",
     "/terms",
     "/affiliate-disclosure",
