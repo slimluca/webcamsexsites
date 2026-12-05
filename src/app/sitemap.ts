@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/free-webcam-sex-sites",
     "/chaturbate-review",
     "/bongacams-review",
+    "/livejasmin-review",
     "/chaturbate-vs-bongacams",
     "/cams",
     "/privacy",
@@ -16,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/affiliate-disclosure",
   ];
 
-  const lastModified = new Date("2026-11-01");
+  const lastModified = new Date("2026-12-05");
 
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${siteUrl}${path}`,

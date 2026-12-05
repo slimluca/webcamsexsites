@@ -5,6 +5,7 @@ const nav = [
   { href: "/cams", label: "Categories" },
   { href: "/chaturbate-review", label: "Chaturbate" },
   { href: "/bongacams-review", label: "BongaCams" },
+  { href: "/livejasmin-review", label: "LiveJasmin" },
   { href: "/free-webcam-sex-sites", label: "Free Cams" },
 ];
 

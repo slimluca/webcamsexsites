@@ -3,11 +3,12 @@ import { affiliateSites } from "@/lib/affiliates";
 import SiteCard from "@/components/SiteCard";
 import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
+import Link from "next/link";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Best Webcam Sites 2026 — Ranked & Compared",
+  title: "Best Webcam Sex Sites 2026 — Ranked & Compared",
   description:
-    "The best live webcam sex sites in 2026 ranked by free content, model variety, reliability and value. Chaturbate, BongaCams, Stripchat and more.",
+    "Best live sex cam sites in 2026 ranked by free public rooms, model variety, private shows and value. Chaturbate, BongaCams and more. Editorial scores.",
   path: "/best-webcam-sites",
 });
 
@@ -19,12 +20,10 @@ export default function BestWebcamSitesPage() {
           Rankings · 2026
         </p>
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
-          Best Webcam Sites Right Now
+          Best Webcam Sex Sites Right Now
         </h1>
         <p className="max-w-2xl text-muted">
-          Side-by-side comparison of the top live cam platforms. Focused on
-          free public rooms, private show quality, and overall experience —
-          not hype.
+          Side-by-side comparison of the top live cam platforms. Focused on free public sex cams, private show quality, and overall experience. Scores are editorial and independent of affiliate relationships.
         </p>
       </header>
 
@@ -36,7 +35,7 @@ export default function BestWebcamSitesPage() {
               <th className="px-4 py-3 font-semibold">Site</th>
               <th className="px-4 py-3 font-semibold">Score</th>
               <th className="px-4 py-3 font-semibold">Best for</th>
-              <th className="px-4 py-3 font-semibold">Free?</th>
+              <th className="px-4 py-3 font-semibold">Free public rooms?</th>
               <th className="px-4 py-3 font-semibold"></th>
             </tr>
           </thead>
@@ -54,7 +53,7 @@ export default function BestWebcamSitesPage() {
                   {site.freeToJoin ? (
                     <span className="text-success">Yes</span>
                   ) : (
-                    "No"
+                    "Limited"
                   )}
                 </td>
                 <td className="px-4 py-3">
@@ -77,21 +76,29 @@ export default function BestWebcamSitesPage() {
           How to choose a webcam site
         </h2>
         <p>
-          Start with free public rooms to learn the interface. Move to private
-          shows only when you know what you want. Compare token prices and
-          refund policies before buying large packs. Mobile performance matters
-          — test the site on your phone before spending.
+          Start with free public rooms to learn the interface and see current models. Move to private sex shows only when you know what you want. Compare token or credit prices and refund policies before buying large packs. Test the site on your phone — mobile performance matters for live streams.
         </p>
         <p>
           For detailed breakdowns see our{" "}
-          <a href="/chaturbate-review" className="text-accent">
+          <Link href="/chaturbate-review" className="text-accent">
             Chaturbate review
-          </a>{" "}
-          and{" "}
-          <a href="/bongacams-review" className="text-accent">
+          </Link>
+          ,{" "}
+          <Link href="/bongacams-review" className="text-accent">
             BongaCams review
-          </a>
+          </Link>
+          , and{" "}
+          <Link href="/livejasmin-review" className="text-accent">
+            LiveJasmin review
+          </Link>
+          . Also read the{" "}
+          <Link href="/chaturbate-vs-bongacams" className="text-accent">
+            Chaturbate vs BongaCams comparison
+          </Link>
           .
+        </p>
+        <p>
+          Live model availability changes constantly. The directory on the homepage shows who is streaming right now from Chaturbate, BongaCams and LiveJasmin.
         </p>
       </section>
     </article>

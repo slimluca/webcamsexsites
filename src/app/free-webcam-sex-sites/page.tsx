@@ -5,9 +5,9 @@ import AffiliateCta from "@/components/AffiliateCta";
 import SiteCard from "@/components/SiteCard";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Free Webcam Sex Sites — Watch Live Without Paying",
+  title: "Free Webcam Sex Sites — Watch Live Sex Cams Without Paying",
   description:
-    "Best free webcam sex sites with real public rooms. No signup required to watch on many platforms. Compare free live cam options for 2026.",
+    "Best free webcam sex sites with real public rooms. Watch live sex cams on Chaturbate and BongaCams without paying. Tips and private shows are optional.",
   path: "/free-webcam-sex-sites",
 });
 
@@ -24,9 +24,7 @@ export default function FreeWebcamSitesPage() {
           Free Webcam Sex Sites
         </h1>
         <p className="max-w-2xl text-muted">
-          These platforms let you watch live public rooms for free. Tips and
-          private shows are optional. Below are the strongest free options we
-          recommend.
+          These platforms let you watch live public sex cams for free. Tips and private shows are optional. Below are the strongest free options currently recommended.
         </p>
       </header>
 
@@ -41,10 +39,10 @@ export default function FreeWebcamSitesPage() {
           What “free” actually means
         </h2>
         <p>
-          Free usually means public chat rooms. Models set goals and tip menus;
-          viewers who tip get more interaction. Private shows cost tokens or
-          per-minute rates. You can use every site below without paying if you
-          only watch public rooms.
+          Free usually means public chat rooms. Models set tip goals and tip menus; viewers who tip get more interaction or specific actions. Private sex shows cost tokens or per-minute rates. You can use Chaturbate and BongaCams without paying if you only watch public rooms.
+        </p>
+        <p>
+          LiveJasmin is more premium and typically requires credits for full private shows, though short previews are often available. The live directory on the homepage lets you browse current free public rooms from Chaturbate and BongaCams right now.
         </p>
         <div className="flex flex-wrap gap-3 pt-2">
           <AffiliateCta slug="chaturbate" label="Free on Chaturbate" />

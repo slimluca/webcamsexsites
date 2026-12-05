@@ -13,12 +13,10 @@ export default function HomePage() {
             Updated for 2026 · 18+
           </p>
           <h1 className="mb-4 text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">
-            Best Webcam Sex Sites — Honest Reviews
+            Best Live Sex Cams & Webcam Reviews
           </h1>
           <p className="mb-8 text-base leading-relaxed text-muted sm:text-lg">
-            Compare top live cam platforms side by side. Free public rooms,
-            private shows, token systems, and which sites actually convert for
-            real users.
+            Browse live sex cams from Chaturbate, BongaCams and LiveJasmin in one directory. Filter by platform, search channel names, and read independent reviews. Public rooms are free to watch; private shows and tips are optional.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link
@@ -42,7 +40,7 @@ export default function HomePage() {
           <div>
             <h2 className="text-2xl font-bold">Top rated platforms</h2>
             <p className="mt-1 text-sm text-muted">
-              Ranked by variety, free content, reliability, and user experience.
+              Ranked by free content, model variety, private show tools, and overall experience. Scores are editorial.
             </p>
           </div>
           <Link
@@ -62,7 +60,7 @@ export default function HomePage() {
       <section>
         <h2 className="mb-2 text-2xl font-bold">Browse by category</h2>
         <p className="mb-6 text-sm text-muted">
-          Jump into niche live cam pages optimised for search intent.
+          Jump to focused guides for MILF, Asian, couples, fetish, Italian, South Africa and more. Each page explains how to use the live directory filters.
         </p>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {categories.map((cat) => (
@@ -81,16 +79,16 @@ export default function HomePage() {
         <h2 className="mb-3 text-xl font-bold">Quick picks</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border border-card-border p-4">
-            <p className="mb-1 text-sm font-semibold">Best overall free cams</p>
+            <p className="mb-1 text-sm font-semibold">Best overall free sex cams</p>
             <p className="mb-3 text-xs text-muted">
-              Huge public rooms and constant activity.
+              Huge public rooms and constant activity on Chaturbate.
             </p>
             <AffiliateCta slug="chaturbate" label="Open Chaturbate" />
           </div>
           <div className="rounded-xl border border-card-border p-4">
             <p className="mb-1 text-sm font-semibold">Strong for Europe</p>
             <p className="mb-3 text-xs text-muted">
-              Great model quality and private show tools.
+              Good model quality and private show tools on BongaCams.
             </p>
             <AffiliateCta slug="bongacams" label="Open BongaCams" />
           </div>
@@ -102,13 +100,10 @@ export default function HomePage() {
           How we rank webcam sites
         </h2>
         <p>
-          We score platforms on free content quality, model variety, stream
-          reliability, payment clarity, mobile experience, and support. Rankings
-          are editorial and updated as platforms change. Affiliate relationships
-          do not buy higher placement.
+          We score platforms on free public room quality, model variety, stream reliability, payment clarity, mobile experience, and support. Rankings are editorial and updated as platforms change. Affiliate relationships do not buy higher placement.
         </p>
         <p>
-          Always use platforms that verify models are 18+. Read our{" "}
+          The live directory shows current models from Chaturbate, BongaCams and LiveJasmin. Availability changes frequently. Always use platforms that verify models are 18+. Read our{" "}
           <Link href="/affiliate-disclosure" className="text-accent">
             affiliate disclosure
           </Link>{" "}
