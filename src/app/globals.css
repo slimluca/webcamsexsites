@@ -50,3 +50,77 @@ a {
   background: var(--accent);
   color: white;
 }
+
+:root {
+  --background: #06152c;
+  --foreground: #f2f8ff;
+  --muted: #b9cee7;
+  --card: #102e52;
+  --card-border: #35618a;
+  --accent: #1568aa;
+  --accent-hover: #217dc3;
+  --accent-soft: #173e66;
+}
+
+body {
+  background: radial-gradient(ellipse at 72% 0%, #174984 0%, transparent 55%), #06152c;
+  font-family: system-ui, sans-serif;
+}
+
+.directory-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  max-width: 1500px;
+  margin: auto;
+  padding: 1rem;
+  align-items: start;
+}
+
+.live-panel {
+  padding: clamp(.9rem, 2vw, 1.4rem);
+  border: 1px solid #437cb2;
+  border-radius: 1rem;
+  background: linear-gradient(150deg, #173d68, #091e3d);
+  box-shadow: inset 0 1px 0 #79c9ff55, 0 12px 24px #03091755;
+}
+
+.directory-nav { display: flex; flex-wrap: wrap; gap: .7rem; }
+.directory-nav a { padding: .42rem .6rem; }
+.directory-nav a:hover { background: #225080; border-radius: .45rem; }
+.live-chip {
+  background: linear-gradient(#244f78, #102a4b);
+  border: 1px solid #567fa5;
+  border-radius: .6rem;
+  padding: .55rem .8rem;
+  cursor: pointer;
+}
+.live-chip[aria-pressed="true"] { background: #1568aa; border-color: #8bdcff; }
+.live-input {
+  display: block;
+  width: 100%;
+  margin-top: .25rem;
+  background: #0b2341;
+  border: 1px solid #567fa5;
+  border-radius: .6rem;
+  padding: .55rem .75rem;
+}
+.live-room {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #437cb2;
+  border-radius: .75rem;
+  background: linear-gradient(#214e7d, #0b2444);
+}
+.live-room img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #102e52; }
+:focus-visible { outline: 2px solid #a8e8ff; outline-offset: 3px; }
+
+@media (min-width: 950px) {
+  .directory-shell { grid-template-columns: 10rem minmax(0, 1fr); }
+  .directory-nav { position: sticky; top: 5rem; flex-direction: column; }
+  .directory-aside { display: none; }
+}
+@media (min-width: 1200px) {
+  .directory-shell { grid-template-columns: 11rem minmax(0, 1fr) 12rem; }
+  .directory-aside { display: flex; }
+}

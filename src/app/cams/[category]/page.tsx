@@ -1,3 +1,4 @@
+import LiveDirectory from "@/components/LiveDirectory";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { categories, getCategoryBySlug } from "@/lib/categories";
@@ -16,11 +17,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category } = await params;
   const cat = getCategoryBySlug(category);
   if (!cat) return {};
-  return buildMetadata({
+  return { ...buildMetadata({
     title: cat.title,
     description: cat.description,
     path: `/cams/${cat.slug}`,
-  });
+  }), ...(cat.draft ? { robots: { index: false, follow: true } } : {}) };
 }
 
 export default async function CategoryPage({ params }: Props) {
@@ -42,6 +43,7 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </header>
 
+      <LiveDirectory category={cat.slug} />
       <section>
         <h2 className="mb-4 text-xl font-bold">Recommended platforms</h2>
         <div className="grid gap-5 md:grid-cols-3">
@@ -51,15 +53,15 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="space-y-3 text-sm leading-relaxed text-muted">
+      <section className="live-panel space-y-3 text-base leading-relaxed text-muted">
         <h2 className="text-xl font-bold text-foreground">
           Finding {cat.name.toLowerCase()} shows
         </h2>
-        <p>
+        {cat.editorial?.length ? cat.editorial.map((paragraph) => <p key={paragraph}>{paragraph}</p>) : <p>
           Use each platform&apos;s tag and search filters for &quot;{cat.name}
           &quot;. Public rooms are free; tip or go private only if you want more
           control. Always confirm you are on an 18+ verified platform.
-        </p>
+        </p>}
       </section>
     </article>
   );

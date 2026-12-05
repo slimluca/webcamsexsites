@@ -1,20 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AgeGate from "@/components/AgeGate";
 import { buildMetadata, siteName } from "@/lib/seo";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   ...buildMetadata({
@@ -37,13 +27,26 @@ export default function RootLayout({
         <meta name="RATING" content="RTA-ACCT-000047-RTA" />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className="antialiased"
       >
         <AgeGate />
         <Header />
-        <main className="mx-auto min-h-[70vh] max-w-6xl px-4 py-8 sm:px-6">
-          {children}
-        </main>
+        <div className="directory-shell">
+          <nav aria-label="Directory" className="directory-nav live-panel">
+            <Link href="/">Home</Link>
+            <Link href="/cams">Live now &amp; categories</Link>
+            <Link href="/cams/hd">HD</Link>
+            <Link href="/cams/new">New</Link>
+            <Link href="/best-webcam-sites">Compare platforms</Link>
+          </nav>
+          <main className="min-w-0 min-h-[70vh]">{children}</main>
+          <aside className="directory-nav directory-aside live-panel" aria-label="Platform guides">
+            <strong>Platform guides</strong>
+            <Link href="/chaturbate-review">Chaturbate</Link>
+            <Link href="/bongacams-review">BongaCams</Link>
+            <Link href="/cams">LiveJasmin listings</Link>
+          </aside>
+        </div>
         <Footer />
       </body>
     </html>
