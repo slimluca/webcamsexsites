@@ -1,21 +1,22 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
+import Link from "next/link";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chaturbate vs BongaCams (2026) — Which Is Better?",
+  title: "Chaturbate vs BongaCams (2026) — Free Sex Cams Compared",
   description:
-    "Chaturbate vs BongaCams compared: free content, model variety, private shows, tokens, and which platform wins for different users in 2026.",
+    "Chaturbate vs BongaCams compared: free public sex cams, model variety, private shows, tokens, European focus, and which platform suits different users in 2026.",
   path: "/chaturbate-vs-bongacams",
 });
 
 const rows = [
-  ["Free public rooms", "Excellent", "Excellent"],
-  ["Model volume", "Highest", "Very high"],
+  ["Free public rooms", "Excellent — large volume", "Excellent — strong selection"],
+  ["Model volume", "Highest overall", "Very high, strong EU"],
   ["EU model strength", "Strong", "Excellent"],
-  ["Private shows", "Good", "Excellent"],
+  ["Private shows", "Good, model-priced", "Excellent tools"],
   ["Mobile experience", "Strong", "Good"],
-  ["Best for beginners", "Yes", "Also good"],
+  ["Best for beginners", "Yes — free-first", "Also good"],
 ];
 
 export default function ComparisonPage() {
@@ -29,8 +30,7 @@ export default function ComparisonPage() {
           Chaturbate vs BongaCams
         </h1>
         <p className="text-muted">
-          Both are top-tier free live cam platforms. The right choice depends on
-          volume vs European focus and how you use private shows.
+          Both are top-tier free live sex cam platforms. The right choice depends on room volume versus European focus and how you use private shows.
         </p>
       </header>
 
@@ -58,12 +58,15 @@ export default function ComparisonPage() {
       <section className="space-y-3 text-sm leading-relaxed text-muted">
         <h2 className="text-xl font-bold text-foreground">Our take</h2>
         <p>
-          Pick <strong className="text-foreground">Chaturbate</strong> if you
-          want maximum rooms online at any hour and a simple free-first
-          experience. Pick{" "}
-          <strong className="text-foreground">BongaCams</strong> if you lean
-          European models and private-show features. Many users keep accounts on
-          both.
+          Pick <strong className="text-foreground">Chaturbate</strong> if you want the largest number of free public sex cams online at any hour and a simple free-first experience. Pick{" "}
+          <strong className="text-foreground">BongaCams</strong> if you prefer European models and stronger private-show tools. Many users keep accounts on both and switch depending on who is online.
+        </p>
+        <p>
+          LiveJasmin is a different style — more premium and private-show focused with fewer free public rooms. See our{" "}
+          <Link href="/livejasmin-review" className="text-accent">LiveJasmin review</Link> for that comparison.
+        </p>
+        <p>
+          Use the live directory on the homepage to see current rooms from both platforms side by side. Availability changes constantly.
         </p>
       </section>
 

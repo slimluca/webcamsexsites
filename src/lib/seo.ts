@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const siteName = "Webcam Sex Sites";
 const siteUrl = "https://webcamsexsites.com";
 const defaultDescription =
-  "Compare the best live webcam sex sites in 2026. Honest reviews of Chaturbate, BongaCams and more — free rooms, private shows, and clear ratings.";
+  "Browse live sex cams from Chaturbate, BongaCams and LiveJasmin. Independent reviews, category guides, and free public rooms. 18+ only.";
 
 export function buildMetadata({
   title,
