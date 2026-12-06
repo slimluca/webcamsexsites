@@ -26,6 +26,7 @@ export default function RootLayout({
       <head>
         <meta name="rating" content="adult" />
         <meta name="RATING" content="RTA-ACCT-000047-RTA" />
+        <meta name="msvalidate.01" content="9A962A6CE5D7DEECD66EBF92D3026B2F" />
       </head>
       <body
         className="antialiased"
