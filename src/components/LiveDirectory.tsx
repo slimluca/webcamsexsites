@@ -57,7 +57,10 @@ export default function LiveDirectory({ category = "", home = false, categoryRou
     const filter = normalize(wanted);
     return tag === filter || tag.startsWith(filter);
   };
+  // Omit rooms carrying youth-coded sexual tags from this adults-only directory.
+  const excludedYouthCodedTag = /teen|young|student|school/i;
   const roomGroups = visibleFeeds.map(feed => feed.rooms.filter(room =>
+    !room.tags.some(value => excludedYouthCodedTag.test(value)) &&
     (gender === "all" || room.tags.some(value => matchesGender(value, gender))) &&
     (!category || room.tags.some(value => matchesCategory(value, category))) &&
     (!tag || room.tags.includes(tag)) &&
@@ -68,8 +71,6 @@ export default function LiveDirectory({ category = "", home = false, categoryRou
   ).flat();
   const start = roomPage * pageSize;
   const unavailable = visibleFeeds.filter(feed => feed.status === "unavailable");
-  // Do not surface provider tags that use youth-coded sexual labels in this adults-only directory.
-  const excludedYouthCodedTag = /teen|young|student|school/i;
   const availableTags = [...new Set(visibleFeeds.flatMap(feed => feed.rooms.flatMap(room => room.tags)))].filter(value => !excludedYouthCodedTag.test(value)).sort();
   return (
     <section className="live-panel space-y-4" aria-labelledby="live-title">
