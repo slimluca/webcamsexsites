@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AgeGate from "@/components/AgeGate";
+import DirectorySidebars from "@/components/DirectorySidebars";
+import { categories } from "@/lib/categories";
 import { buildMetadata, siteName } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -32,21 +33,8 @@ export default function RootLayout({
         <AgeGate />
         <Header />
         <div className="directory-shell">
-          <nav aria-label="Directory" className="directory-nav live-panel">
-            <Link href="/">Home</Link>
-            <Link href="/cams">Browse live</Link>
-            <Link href="/hd">HD</Link>
-            <Link href="/new">New</Link>
-            <Link href="/best-webcam-sites">Site guides</Link>
-            <Link href="/become-a-model">Become a model</Link>
-          </nav>
+          <DirectorySidebars categories={categories.map(({ slug, name, tag }) => ({ slug, name, tag }))} />
           <main className="min-w-0 min-h-[70vh]">{children}</main>
-          <aside className="directory-nav directory-aside live-panel" aria-label="Platform guides">
-            <strong>Browse platforms</strong>
-            <Link href="/chaturbate-review">Chaturbate</Link>
-            <Link href="/bongacams-review">BongaCams</Link>
-            <Link href="/livejasmin-review">LiveJasmin</Link>
-          </aside>
         </div>
         <Footer />
       </body>

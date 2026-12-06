@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/affiliate-disclosure",
   ];
 
-  const lastModified = new Date("2026-12-05");
+  const lastModified = new Date("2026-12-06");
 
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${siteUrl}${path}`,

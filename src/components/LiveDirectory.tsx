@@ -1,11 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import { providers, type Feed, type Provider } from "@/lib/live";
 
 type CategoryRoute = { slug: string; tag: string };
 
 export default function LiveDirectory({ category = "", home = false, categoryRoutes = [] }: { category?: string; home?: boolean; categoryRoutes?: CategoryRoute[] }) {
+  const router = useRouter();
   const initialGender = category === "men" || category === "boy" ? "men" : category === "couples" || category === "group" ? "couples" : category === "trans" || category === "transgender" ? "trans" : "women";
   const [allowed, setAllowed] = useState(false);
   const [feeds, setFeeds] = useState<Feed[] | null>(null);
@@ -85,7 +87,7 @@ export default function LiveDirectory({ category = "", home = false, categoryRou
           setTag(selectedTag); setRoomPage(0);
           const normalized = normalize(selectedTag);
           const route = categoryRoutes.find(item => normalize(item.tag) === normalized || normalize(item.slug) === normalized);
-          if (route) window.location.assign(`/${route.slug}`);
+          if (route) router.push(`/${route.slug}`);
         }}>
           <option value="">All tags</option>
           {availableTags.map(value => <option key={value} value={value}>{value}</option>)}
