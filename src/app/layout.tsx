@@ -1,24 +1,14 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AgeGate from "@/components/AgeGate";
 import { buildMetadata, siteName } from "@/lib/seo";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: "Best Webcam Sex Sites 2026 — Reviews & Comparisons",
+    title: "Live Adult Webcam Directory and Platform Reviews",
     path: "/",
   }),
   metadataBase: new URL("https://webcamsexsites.com"),
@@ -37,13 +27,27 @@ export default function RootLayout({
         <meta name="RATING" content="RTA-ACCT-000047-RTA" />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className="antialiased"
       >
         <AgeGate />
         <Header />
-        <main className="mx-auto min-h-[70vh] max-w-6xl px-4 py-8 sm:px-6">
-          {children}
-        </main>
+        <div className="directory-shell">
+          <nav aria-label="Directory" className="directory-nav live-panel">
+            <Link href="/">Home</Link>
+            <Link href="/cams">Browse live</Link>
+            <Link href="/hd">HD</Link>
+            <Link href="/new">New</Link>
+            <Link href="/best-webcam-sites">Site guides</Link>
+            <Link href="/become-a-model">Become a model</Link>
+          </nav>
+          <main className="min-w-0 min-h-[70vh]">{children}</main>
+          <aside className="directory-nav directory-aside live-panel" aria-label="Platform guides">
+            <strong>Browse platforms</strong>
+            <Link href="/chaturbate-review">Chaturbate</Link>
+            <Link href="/bongacams-review">BongaCams</Link>
+            <Link href="/livejasmin-review">LiveJasmin</Link>
+          </aside>
+        </div>
         <Footer />
       </body>
     </html>

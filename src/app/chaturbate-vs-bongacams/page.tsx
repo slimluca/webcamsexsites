@@ -1,23 +1,13 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
-import Link from "next/link";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chaturbate vs BongaCams (2026) — Free Sex Cams Compared",
+  title: "Chaturbate vs BongaCams: Live Rooms, Access and Pricing",
   description:
-    "Chaturbate vs BongaCams compared: free public sex cams, model variety, private shows, tokens, European focus, and which platform suits different users in 2026.",
+    "Compare Chaturbate and BongaCams by browsing current channels and checking public room access, private session terms and token costs.",
   path: "/chaturbate-vs-bongacams",
 });
-
-const rows = [
-  ["Free public rooms", "Excellent — large volume", "Excellent — strong selection"],
-  ["Model volume", "Highest overall", "Very high, strong EU"],
-  ["EU model strength", "Strong", "Excellent"],
-  ["Private shows", "Good, model-priced", "Excellent tools"],
-  ["Mobile experience", "Strong", "Good"],
-  ["Best for beginners", "Yes — free-first", "Also good"],
-];
 
 export default function ComparisonPage() {
   return (
@@ -30,50 +20,21 @@ export default function ComparisonPage() {
           Chaturbate vs BongaCams
         </h1>
         <p className="text-muted">
-          Both are top-tier free live sex cam platforms. The right choice depends on room volume versus European focus and how you use private shows.
+          Compare browsing, account requirements and paid room options before choosing between these two platforms.
         </p>
       </header>
-
-      <div className="overflow-x-auto rounded-2xl border border-card-border">
-        <table className="w-full min-w-[480px] text-left text-sm">
-          <thead className="bg-card text-xs uppercase tracking-wider text-muted">
-            <tr>
-              <th className="px-4 py-3">Factor</th>
-              <th className="px-4 py-3">Chaturbate</th>
-              <th className="px-4 py-3">BongaCams</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map(([factor, cb, bc]) => (
-              <tr key={factor} className="border-t border-card-border">
-                <td className="px-4 py-3 font-medium">{factor}</td>
-                <td className="px-4 py-3 text-muted">{cb}</td>
-                <td className="px-4 py-3 text-muted">{bc}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-
-      <section className="space-y-3 text-sm leading-relaxed text-muted">
-        <h2 className="text-xl font-bold text-foreground">Our take</h2>
-        <p>
-          Pick <strong className="text-foreground">Chaturbate</strong> if you want the largest number of free public sex cams online at any hour and a simple free-first experience. Pick{" "}
-          <strong className="text-foreground">BongaCams</strong> if you prefer European models and stronger private-show tools. Many users keep accounts on both and switch depending on who is online.
-        </p>
-        <p>
-          LiveJasmin is a different style — more premium and private-show focused with fewer free public rooms. See our{" "}
-          <Link href="/livejasmin-review" className="text-accent">LiveJasmin review</Link> for that comparison.
-        </p>
-        <p>
-          Use the live directory on the homepage to see current rooms from both platforms side by side. Availability changes constantly.
-        </p>
-      </section>
 
       <div className="flex flex-wrap gap-3">
         <AffiliateCta slug="chaturbate" label="Try Chaturbate" />
         <AffiliateCta slug="bongacams" label="Try BongaCams" />
       </div>
+      <section className="live-panel directory-editorial space-y-3">
+        <h2>Compare Chaturbate and BongaCams on the same visit</h2>
+        <p>Open the Chaturbate tab in the live directory, then repeat the same browse on BongaCams. Keep the category and gender choices consistent if you want a similar starting point. This gives you a view of the rooms available to you at roughly the same time. The numbers you see are only the listings returned to this directory, so use them to choose a room rather than as a count of the entire platform.</p>
+        <p>Open a few source rooms on each service. Notice whether it is easy to find the presenter’s description, check the current room mode and move back to the listings. If you want to use chat, see whether the service asks you to log in first and which room rules apply. If you are comparing mobile experience, try both on the phone and connection you expect to use. Individual broadcasters and network quality can make a single sample misleading.</p>
+        <p>For paid options, compare the specific decision you would make on each service. Check what the platform charges in your currency, how many units it supplies and what a room asks for. Read any minimum duration and what happens when a private session ends. A lower advertised bundle price may be less useful if the room you want requires more credits than the bundle contains.</p>
+        <p>If you already follow a broadcaster on one platform, that may settle the choice for that visit. If you are exploring unfamiliar rooms, clear any extra filters and compare how quickly you find one you want to open. Use the individual reviews for further guidance before spending.</p>
+      </section>
     </article>
   );
 }

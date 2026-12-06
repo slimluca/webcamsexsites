@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const categoryEntries: MetadataRoute.Sitemap = categories.map((c) => ({
-    url: `${siteUrl}/cams/${c.slug}`,
+    url: `${siteUrl}/${c.slug}`,
     lastModified,
     changeFrequency: "weekly",
     priority: 0.7,

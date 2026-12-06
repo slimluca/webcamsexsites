@@ -1,0 +1,19 @@
+[Unit]
+Description=Webcamsexsites Next.js
+After=network.target
+
+[Service]
+Type=simple
+User=webcamsexsites
+WorkingDirectory=/home/webcamsexsites/apps/webcamsexsites/current
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+EnvironmentFile=/etc/webcamsexsites.env
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

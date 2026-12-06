@@ -3,12 +3,11 @@ export type AffiliateSite = {
   name: string;
   slug: string;
   tagline: string;
-  score: number;
   pros: string[];
   cons: string[];
   highlights: string[];
-  /** Replace with your real affiliate URLs */
-  affiliateUrl: string;
+  /** Dynamic partners use their tracked online-room URLs in /go/[slug]. */
+  affiliateUrl?: string;
   freeToJoin: boolean;
   bestFor: string;
 };
@@ -19,7 +18,6 @@ export const affiliateSites: AffiliateSite[] = [
     name: "Chaturbate",
     slug: "chaturbate",
     tagline: "Huge free public shows and active tipping culture",
-    score: 9.4,
     pros: [
       "Massive model selection online 24/7",
       "Free public chat rooms",
@@ -28,7 +26,6 @@ export const affiliateSites: AffiliateSite[] = [
     ],
     cons: ["Public rooms can feel crowded", "Token packs vary by region"],
     highlights: ["Free to watch", "HD streams", "Interactive tips"],
-    affiliateUrl: "https://chaturbate.com/?track=YOUR_AFFILIATE_ID",
     freeToJoin: true,
     bestFor: "Users who want free shows and high variety",
   },
@@ -37,7 +34,6 @@ export const affiliateSites: AffiliateSite[] = [
     name: "BongaCams",
     slug: "bongacams",
     tagline: "Strong European traffic and flexible private options",
-    score: 9.1,
     pros: [
       "Excellent model quality in EU geos",
       "Good private show tools",
@@ -46,27 +42,23 @@ export const affiliateSites: AffiliateSite[] = [
     ],
     cons: ["Interface can feel busy", "Fewer US-focused models than CB"],
     highlights: ["Free registration", "Token system", "Private shows"],
-    affiliateUrl: "https://bongacams.com/?track=YOUR_AFFILIATE_ID",
     freeToJoin: true,
     bestFor: "European audiences and private-show fans",
   },
   {
-    id: "stripchat",
-    name: "Stripchat",
-    slug: "stripchat",
-    tagline: "Modern UI with VR and interactive toys",
-    score: 8.9,
+    id: "livejasmin",
+    name: "LiveJasmin",
+    slug: "livejasmin",
+    tagline: "A curated live directory with premium private-room options",
     pros: [
-      "Clean modern design",
-      "VR and interactive toy support",
-      "Good free content layer",
-      "Strong niche tags",
+      "Live rooms supplied by the platform feed",
+      "Female, male, couples and other directory choices",
+      "Room links can be filtered by visitor location restrictions",
     ],
-    cons: ["Token economy takes learning", "Premium features cost more"],
-    highlights: ["VR cams", "Interactive toys", "HD"],
-    affiliateUrl: "https://stripchat.com/?track=YOUR_AFFILIATE_ID",
-    freeToJoin: true,
-    bestFor: "Tech-forward users and niche browsing",
+    cons: ["Some rooms may be restricted by location", "Paid features vary by room"],
+    highlights: ["Live listings", "Room filters", "Location-aware links"],
+    freeToJoin: false,
+    bestFor: "Visitors who prefer a curated room directory",
   },
 ];
 

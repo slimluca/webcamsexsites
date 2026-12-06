@@ -6,9 +6,9 @@ import AffiliateCta from "@/components/AffiliateCta";
 const site = getSiteBySlug("chaturbate")!;
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chaturbate Review 2026 — Free Public Rooms & Tokens",
+  title: "Chaturbate Review 2026 — Pros, Cons & Verdict",
   description:
-    "Chaturbate review: free live sex cams, public rooms, tip menus, private shows, mobile experience, and who it suits in 2026. Affiliate link disclosed.",
+    "Honest Chaturbate review: free public shows, tokens, mobile app, pros and cons. Is Chaturbate still the best free live cam site in 2026?",
   path: "/chaturbate-review",
 });
 
@@ -17,7 +17,7 @@ export default function ChaturbateReviewPage() {
     <article className="mx-auto max-w-3xl space-y-8">
       <header className="space-y-3">
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">
-          Review · Score {site.score}/10
+          Platform review
         </p>
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
           Chaturbate Review (2026)
@@ -48,46 +48,41 @@ export default function ChaturbateReviewPage() {
       <section className="space-y-3 text-sm leading-relaxed text-muted">
         <h2 className="text-xl font-bold text-foreground">Overview</h2>
         <p>
-          Chaturbate is one of the largest free live sex cam platforms. Public rooms are free to watch with no account required for basic viewing. Models earn through tips, tip menus, and private shows. The catalogue is huge, which gives excellent variety but can feel noisy for new users looking for a specific type of show.
+          Chaturbate is one of the services included in this directory. Use its current room list to explore the available broadcasts and check what each room offers before using any paid features.
         </p>
-        <h2 className="text-xl font-bold text-foreground">Tokens, tip menus & private shows</h2>
+        <h2 className="text-xl font-bold text-foreground">Tokens & pricing</h2>
         <p>
-          Interaction runs on tokens. Pack prices vary by region and current promotions. Most rooms display tip menus so you can see the price for specific actions before you spend. Private shows are priced by the model and give you one-on-one time. Start with a small pack until you understand how much you use.
+          Interaction runs on tokens. Pack prices vary by region and promotions.
+          Start with a small pack until you know how much you use. Always check
+          the current price list inside the site before buying.
         </p>
         <h2 className="text-xl font-bold text-foreground">Who it is for</h2>
         <p>
-          Best for users who want free public sex cams first, high model variety, and an active tipping culture. It works well on mobile. If you prefer a quieter European-focused experience or stronger private-show tools, compare it with BongaCams.
+          Best for users who want free public content first, high model
+          variety, and an active tipping culture. If you prefer a quieter,
+          more curated European feel, compare with BongaCams.
         </p>
         <h2 className="text-xl font-bold text-foreground">Verdict</h2>
         <p>
-          Chaturbate scores highly for scale, free content, and reliability. It is a solid default starting point for most first-time users in 2026. Affiliate relationships do not determine this score.
+          Chaturbate may suit visitors who want a large live directory and a
+          free-first way to browse. Compare current rooms with BongaCams and
+          LiveJasmin before choosing where to spend.
         </p>
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-xl font-bold text-foreground">FAQ</h2>
-        <div className="space-y-3 text-sm text-muted">
-          <div>
-            <h3 className="font-semibold text-foreground">Is Chaturbate free to watch?</h3>
-            <p>Yes. Public rooms are free. You only pay if you tip or enter a private show.</p>
-          </div>
-          <div>
-            <h3 className="font-semibold text-foreground">Do I need an account?</h3>
-            <p>Not for basic viewing of public rooms. An account is useful for tipping and private shows.</p>
-          </div>
-          <div>
-            <h3 className="font-semibold text-foreground">How do tip menus work?</h3>
-            <p>Models list prices for specific actions. You tip the listed amount to request that action in the public room.</p>
-          </div>
-        </div>
       </section>
 
       <div className="rounded-2xl border border-accent/30 bg-accent-soft p-6 text-center">
         <p className="mb-4 text-sm font-medium">
           Ready to try Chaturbate? Free to join and watch public rooms.
         </p>
-        <AffiliateCta slug="chaturbate" label="Join Chaturbate" />
+          <AffiliateCta slug="chaturbate" label="Browse Chaturbate" />
       </div>
+      <section className="live-panel directory-editorial space-y-3">
+        <h2>What to look for on Chaturbate</h2>
+        <p>The directory’s Chaturbate tab is useful if you want to look through current channels before opening the provider’s site. Search a familiar name when you have one, and check the provider displayed next to the card to make sure you are following the intended listing. For general browsing, choose a category first and clear it if it hides accounts using another set of labels.</p>
+        <p>When a room opens, take a moment to look at the broadcaster’s description and the controls around the video. Public chat, tips and any private option are different parts of the interface. A message in the room can explain how the presenter wants viewers to use those features. Read the current terms in the room before assuming a previous session’s options still apply.</p>
+        <p>If you plan to buy tokens, note both the price of the bundle and the amount a room asks for. Check the units, the currency at checkout and whether a paid feature has a minimum duration. The price of a bundle alone does not tell you what you will spend during a session. Decide what you want to use before paying, especially if you are opening the site for the first time.</p>
+        <p>On a phone, check whether the room’s chat, player and account controls are comfortable to use before spending. If a stream is hard to view, try a second channel on the same connection before drawing conclusions about the service. Use our BongaCams comparison if you want to check another interface and choose based on the rooms and controls you actually need.</p>
+      </section>
     </article>
   );
 }

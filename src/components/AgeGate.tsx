@@ -9,13 +9,16 @@ export default function AgeGate() {
   const [allowed, setAllowed] = useState(true);
 
   useEffect(() => {
-    try {
-      const ok = localStorage.getItem(STORAGE_KEY) === "1";
-      setAllowed(ok);
-    } catch {
-      setAllowed(false);
-    }
-    setReady(true);
+    const timer = window.setTimeout(() => {
+      try {
+        const ok = localStorage.getItem(STORAGE_KEY) === "1";
+        setAllowed(ok);
+      } catch {
+        setAllowed(false);
+      }
+      setReady(true);
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, []);
 
   function enter() {
@@ -25,6 +28,7 @@ export default function AgeGate() {
       /* ignore */
     }
     setAllowed(true);
+    window.dispatchEvent(new Event("wss-age-confirmed"));
   }
 
   function leave() {

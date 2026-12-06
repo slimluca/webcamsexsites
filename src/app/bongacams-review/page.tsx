@@ -6,9 +6,9 @@ import AffiliateCta from "@/components/AffiliateCta";
 const site = getSiteBySlug("bongacams")!;
 
 export const metadata: Metadata = buildMetadata({
-  title: "BongaCams Review 2026 — Free Rooms & Private Shows",
+  title: "BongaCams Review 2026 — Pros, Cons & Verdict",
   description:
-    "BongaCams review: free live sex cams, European model strength, private show tools, tokens, and pros/cons for 2026. Affiliate link disclosed.",
+    "Honest BongaCams review: free rooms, private shows, token purchases and what to check before spending.",
   path: "/bongacams-review",
 });
 
@@ -17,7 +17,7 @@ export default function BongaCamsReviewPage() {
     <article className="mx-auto max-w-3xl space-y-8">
       <header className="space-y-3">
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">
-          Review · Score {site.score}/10
+          Platform review
         </p>
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
           BongaCams Review (2026)
@@ -48,46 +48,36 @@ export default function BongaCamsReviewPage() {
       <section className="space-y-3 text-sm leading-relaxed text-muted">
         <h2 className="text-xl font-bold text-foreground">Overview</h2>
         <p>
-          BongaCams is a major live cam network with particularly strong reach in Europe. Free public sex cams sit alongside paid private shows and a full token economy. Contests and promotions keep the homepage active. Model quality is often highlighted by European users.
-        </p>
-        <h2 className="text-xl font-bold text-foreground">Free rooms, tokens & private shows</h2>
-        <p>
-          Public rooms are free to watch. Tokens are used for tips and private shows. Private options are flexible and frequently recommended by users who prefer one-on-one sessions. Token packs vary by region; check current pricing inside the site.
+          BongaCams is a major live cam network with particularly strong reach
+          in Europe. Free public shows sit alongside paid privates and a full
+          token economy. Contests and promotions keep the homepage active.
         </p>
         <h2 className="text-xl font-bold text-foreground">Who it is for</h2>
         <p>
-          A strong pick if you care about European model quality and private-show tools. Users who want maximum global volume may still prefer Chaturbate as a primary site and use BongaCams as a second option.
+          Compare the room descriptions and controls that matter to you, particularly if you expect to use chat or private sessions.
         </p>
         <h2 className="text-xl font-bold text-foreground">Verdict</h2>
         <p>
-          High score for quality and private features. Recommended alongside Chaturbate rather than as a strict either/or for most people. Editorial score is independent of affiliate relationships.
+          BongaCams is one of the three platforms represented in this live
+          directory. Compare its current feed with Chaturbate and LiveJasmin,
+          then review the provider’s own terms and room details before choosing
+          a service.
         </p>
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-xl font-bold text-foreground">FAQ</h2>
-        <div className="space-y-3 text-sm text-muted">
-          <div>
-            <h3 className="font-semibold text-foreground">Is BongaCams free?</h3>
-            <p>Public rooms are free to watch. Tips and private shows require tokens.</p>
-          </div>
-          <div>
-            <h3 className="font-semibold text-foreground">How does it compare to Chaturbate?</h3>
-            <p>BongaCams is often stronger for European models and private tools. Chaturbate usually has higher overall room volume. See our full comparison.</p>
-          </div>
-          <div>
-            <h3 className="font-semibold text-foreground">Do I need to register?</h3>
-            <p>Registration is free and useful for tipping and private shows. Basic public viewing is possible without an account on many rooms.</p>
-          </div>
-        </div>
       </section>
 
       <div className="rounded-2xl border border-accent/30 bg-accent-soft p-6 text-center">
         <p className="mb-4 text-sm font-medium">
           Try BongaCams free — register and browse public rooms.
         </p>
-        <AffiliateCta slug="bongacams" label="Join BongaCams" />
+          <AffiliateCta slug="bongacams" label="Browse BongaCams rooms" />
       </div>
+      <section className="live-panel directory-editorial space-y-3">
+        <h2>What to check when opening a BongaCams room</h2>
+        <p>Choose BongaCams in the live directory if you want to look through the rooms currently supplied by that feed. The separate platform tab can save you opening a result from another service by mistake. When you know an account, search its public name. When you are exploring, choose a relevant category and widen the filter if the current selection gives you few results.</p>
+        <p>The provider’s room information is the place to check whether a chat is open to visitors and what changes when you sign in. Read the rules posted by the broadcaster and look at the controls shown around the player. A public room, a tip and a private session are separate options. Compare the ones you would actually use, regardless of what a room preview or tag suggests.</p>
+        <p>Before paying, check the amount on the platform screen, the room rate and whether the service gives a minimum session length. Remember the amount of local currency you intend to spend as well as any token amount. A balance displayed in units may be easy to misread if you are comparing it with a service that uses different bundles. Keep payment decisions inside the official platform.</p>
+        <p>If you are choosing between BongaCams and Chaturbate, try opening a source room from each tab and see which interface makes the current options clearer for you. A directory snapshot can help you find a room today. It cannot tell you how many channels will be available when you return or whether that particular presenter will be online.</p>
+      </section>
     </article>
   );
 }

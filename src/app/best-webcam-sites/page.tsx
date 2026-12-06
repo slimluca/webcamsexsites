@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { affiliateSites } from "@/lib/affiliates";
 import SiteCard from "@/components/SiteCard";
 import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
-import Link from "next/link";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Best Webcam Sex Sites 2026 — Ranked & Compared",
+  title: "Live Webcam Sites Compared: Chaturbate, BongaCams & LiveJasmin",
   description:
-    "Best live sex cam sites in 2026 ranked by free public rooms, model variety, private shows and value. Chaturbate, BongaCams and more. Editorial scores.",
+    "Compare live adult webcam platforms, browse current rooms and see how Chaturbate, BongaCams and LiveJasmin differ. Affiliate links are disclosed.",
   path: "/best-webcam-sites",
 });
 
@@ -17,13 +17,15 @@ export default function BestWebcamSitesPage() {
     <article className="space-y-10">
       <header className="space-y-3">
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">
-          Rankings · 2026
+          Platform comparison
         </p>
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
-          Best Webcam Sex Sites Right Now
+          Compare Live Webcam Sites
         </h1>
         <p className="max-w-2xl text-muted">
-          Side-by-side comparison of the top live cam platforms. Focused on free public sex cams, private show quality, and overall experience. Scores are editorial and independent of affiliate relationships.
+          Compare the live platforms in this directory by their listings,
+          browsing style and available room types. We do not publish invented
+          scores or claim that affiliate placement proves a platform is best.
         </p>
       </header>
 
@@ -31,31 +33,21 @@ export default function BestWebcamSitesPage() {
         <table className="w-full min-w-[640px] text-left text-sm">
           <thead className="bg-card text-xs uppercase tracking-wider text-muted">
             <tr>
-              <th className="px-4 py-3 font-semibold">Rank</th>
               <th className="px-4 py-3 font-semibold">Site</th>
-              <th className="px-4 py-3 font-semibold">Score</th>
               <th className="px-4 py-3 font-semibold">Best for</th>
-              <th className="px-4 py-3 font-semibold">Free public rooms?</th>
+              <th className="px-4 py-3 font-semibold">Directory</th>
               <th className="px-4 py-3 font-semibold"></th>
             </tr>
           </thead>
           <tbody>
-            {affiliateSites.map((site, i) => (
+            {affiliateSites.map((site) => (
               <tr
                 key={site.id}
                 className="border-t border-card-border hover:bg-card/60"
               >
-                <td className="px-4 py-3 font-bold text-accent">#{i + 1}</td>
                 <td className="px-4 py-3 font-semibold">{site.name}</td>
-                <td className="px-4 py-3">{site.score}/10</td>
                 <td className="px-4 py-3 text-muted">{site.bestFor}</td>
-                <td className="px-4 py-3">
-                  {site.freeToJoin ? (
-                    <span className="text-success">Yes</span>
-                  ) : (
-                    "Limited"
-                  )}
-                </td>
+                <td className="px-4 py-3">Live listings</td>
                 <td className="px-4 py-3">
                   <AffiliateCta slug={site.slug} label="Visit" />
                 </td>
@@ -65,9 +57,15 @@ export default function BestWebcamSitesPage() {
         </table>
       </div>
 
+      <p className="text-xs leading-relaxed text-muted">
+        We may earn a commission when you follow a partner link. This does not
+        change the live room sorting, which uses provider-supplied popularity or
+        rating data where available. See our <Link href="/affiliate-disclosure" className="text-accent underline">affiliate disclosure</Link>.
+      </p>
+
       <div className="grid gap-5 md:grid-cols-3">
-        {affiliateSites.map((site, i) => (
-          <SiteCard key={site.id} site={site} rank={i + 1} />
+        {affiliateSites.map((site) => (
+          <SiteCard key={site.id} site={site} />
         ))}
       </div>
 
@@ -76,30 +74,29 @@ export default function BestWebcamSitesPage() {
           How to choose a webcam site
         </h2>
         <p>
-          Start with free public rooms to learn the interface and see current models. Move to private sex shows only when you know what you want. Compare token or credit prices and refund policies before buying large packs. Test the site on your phone — mobile performance matters for live streams.
+          Start with free public rooms to learn the interface. Move to private
+          shows only when you know what you want. Compare token prices and
+          refund policies before buying large packs. Mobile performance matters
+          — test the site on your phone before spending.
         </p>
         <p>
           For detailed breakdowns see our{" "}
           <Link href="/chaturbate-review" className="text-accent">
             Chaturbate review
-          </Link>
-          ,{" "}
+          </Link>{" "}
+          and{" "}
           <Link href="/bongacams-review" className="text-accent">
             BongaCams review
           </Link>
-          , and{" "}
-          <Link href="/livejasmin-review" className="text-accent">
-            LiveJasmin review
-          </Link>
-          . Also read the{" "}
-          <Link href="/chaturbate-vs-bongacams" className="text-accent">
-            Chaturbate vs BongaCams comparison
-          </Link>
-          .
+          , and the <Link href="/livejasmin-review" className="text-accent">LiveJasmin guide</Link>.
         </p>
-        <p>
-          Live model availability changes constantly. The directory on the homepage shows who is streaming right now from Chaturbate, BongaCams and LiveJasmin.
-        </p>
+      </section>
+      <section className="live-panel directory-editorial space-y-3">
+        <h2>Compare platforms by what you intend to use</h2>
+        <p>Start with something you can check yourself. If you want to browse without creating an account, see what the provider lets you open before signing in. If you already follow several broadcasters, search their channel names and check whether they use the same platform. Someone who wants to discover unfamiliar rooms may care more about usable categories and clear listings than about following a specific account.</p>
+        <p>Use the same device when comparing the platforms. Open a room, try the player and look for the controls you expect to use. Check whether it is easy to close the room, find its description and return to the provider’s listings. If you normally browse on mobile, this is more informative than judging the service from a desktop screenshot. Try more than one room because video and chat can differ from room to room.</p>
+        <p>If paid features matter, check the total price in the platform’s checkout. A token bundle does not tell you by itself what a particular session will cost. Look at the room’s rate, the session terms and the smallest package that covers what you plan to use. If those details are difficult to find, pause before purchasing. Keep the platform’s own billing contact in mind rather than assuming a directory can reverse a charge.</p>
+        <p>The links in this comparison can open partner rooms and may earn us commission. Read the individual guides for context, then use the live directory if you want to compare the channels available to you at the time. The right platform depends on the room, device and features you actually use.</p>
       </section>
     </article>
   );

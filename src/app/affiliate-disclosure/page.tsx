@@ -3,7 +3,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Affiliate Disclosure",
-  description: "How WebcamSexSites.com earns commissions from affiliate links to live cam platforms.",
+  description: "How WebcamSexSites.com earns commissions from affiliate links.",
   path: "/affiliate-disclosure",
 });
 
@@ -13,18 +13,12 @@ export default function DisclosurePage() {
       <h1 className="text-3xl font-black text-foreground">
         Affiliate Disclosure
       </h1>
-      <p>
-        WebcamSexSites.com participates in affiliate programmes operated by major live cam platforms, including Chaturbate, BongaCams, and others. If you click an affiliate link and then register or spend money on the destination site, we may earn a commission. This costs you nothing extra.
-      </p>
-      <p>
-        Rankings, reviews, and editorial text are written independently. Affiliate relationships do not buy higher placement or influence scores. We only recommend platforms that require models to be 18 or older.
-      </p>
-      <p>
-        Always do your own research and check current pricing, terms, and refund policies directly on the platform before spending money. Affiliate links are clearly marked and redirect through our tracking paths.
-      </p>
-      <p>
-        For questions about this disclosure, use the contact method listed in our Privacy Policy.
-      </p>
+      <h2 className="text-xl font-bold text-foreground">How referral links work</h2>
+      <p>Some buttons and room links on WebcamSexSites.com use affiliate tracking. A click can identify this site as the source of the visit. The partner programme decides whether the referral is eligible for commission, which may depend on what happens after the click, such as registration or a purchase. We may be paid for qualifying referrals. The commission arrangement is between this site and the partner programme.</p>
+      <p>We use links in two contexts. Viewer links can open a platform or room to watch. The Become a Model page has separate referral links for people who want to apply as broadcasters. The destination platform handles the application and sets the eligibility criteria. Using a referral link does not guarantee that an application will be accepted or that someone will earn money from broadcasting.</p>
+      <h2 className="text-xl font-bold text-foreground">What to check before you click</h2>
+      <p>For individual room cards, look at the platform name shown beside the channel. Once you open the room, check the destination’s own prices and terms before paying for any feature. This directory does not handle token balances, process charges or make refund decisions for the platforms it links to. If you have a question about a purchase, use the support options on the site that charged you.</p>
+      <p>You can use the guides and category pages to compare platforms before deciding whether to visit a partner. This disclosure applies whenever you encounter a tracked link, including in a guide, a comparison table or the live directory. The outbound link can be tracked even when the page is describing limitations or suggesting that you compare services first.</p>
     </article>
   );
 }

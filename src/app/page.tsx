@@ -1,72 +1,32 @@
+import LiveDirectory from "@/components/LiveDirectory";
 import Link from "next/link";
-import { affiliateSites } from "@/lib/affiliates";
 import { categories } from "@/lib/categories";
-import SiteCard from "@/components/SiteCard";
 import AffiliateCta from "@/components/AffiliateCta";
 
 export default function HomePage() {
   return (
     <div className="space-y-14">
-      <section className="relative overflow-hidden rounded-3xl border border-card-border bg-gradient-to-br from-card via-background to-accent-soft px-6 py-12 sm:px-10">
-        <div className="relative z-10 max-w-2xl">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent">
-            Updated for 2026 · 18+
-          </p>
-          <h1 className="mb-4 text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">
-            Best Live Sex Cams & Webcam Reviews
-          </h1>
-          <p className="mb-8 text-base leading-relaxed text-muted sm:text-lg">
-            Browse live sex cams from Chaturbate, BongaCams and LiveJasmin in one directory. Filter by platform, search channel names, and read independent reviews. Public rooms are free to watch; private shows and tips are optional.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <Link
-              href="/best-webcam-sites"
-              className="rounded-xl bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-hover"
-            >
-              See top ranked sites
-            </Link>
-            <Link
-              href="/free-webcam-sex-sites"
-              className="rounded-xl border border-card-border px-6 py-3 text-sm font-semibold transition hover:border-zinc-500"
-            >
-              Free webcam sites
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="mb-6 flex items-end justify-between gap-4">
-          <div>
-            <h2 className="text-2xl font-bold">Top rated platforms</h2>
-            <p className="mt-1 text-sm text-muted">
-              Ranked by free content, model variety, private show tools, and overall experience. Scores are editorial.
-            </p>
-          </div>
-          <Link
-            href="/best-webcam-sites"
-            className="hidden text-sm font-medium text-accent sm:inline"
-          >
-            Full ranking →
-          </Link>
-        </div>
-        <div className="grid gap-5 md:grid-cols-3">
-          {affiliateSites.map((site, i) => (
-            <SiteCard key={site.id} site={site} rank={i + 1} />
-          ))}
-        </div>
+      <LiveDirectory home categoryRoutes={categories.map(({ slug, tag }) => ({ slug, tag }))} />
+      <section className="live-panel directory-editorial">
+        <h2>Find a live room</h2>
+        <p>The live sex cams directory brings together listings from Chaturbate, BongaCams and LiveJasmin. Use All to browse across providers, or choose a platform tab when you want to stay with one service. Each card identifies its provider, so you can see where it leads before opening it. The directory shows women by default. The gender menu lets you switch to men, couples, trans or all listings.</p>
+        <p>If you already know a channel name, enter it in the search box. Start with a distinctive part of the name if you are unsure of the spelling. When a search is empty, clear the selected tag and check which platform and gender are selected. Those choices narrow the results together. A room can also go offline between the time you see its listing and the time you open it.</p>
+        <h2>Check the room before paying</h2>
+        <p>Opening a card takes you to the platform that hosts the room. Read the room description there and check which features are included before you sign in or buy credits. Public viewing, sending a tip and starting a private session are separate choices. If you are comparing paid sessions, check whether the price is per minute and what the platform says about minimum charges. Keep payments on the provider’s site and use its support channels if you have a billing question.</p>
+        <h2>Choose a starting point</h2>
+        <p>Use the category grid below if you have a preference but no channel name. If you are choosing between services, start with our <Link href="/chaturbate-vs-bongacams">Chaturbate and BongaCams comparison</Link> or the <Link href="/livejasmin-review">LiveJasmin guide</Link>. Both are places to check what to look for before opening a room. Then return to the directory to see which listings are available to you.</p>
       </section>
 
       <section>
         <h2 className="mb-2 text-2xl font-bold">Browse by category</h2>
         <p className="mb-6 text-sm text-muted">
-          Jump to focused guides for MILF, Asian, couples, fetish, Italian, South Africa and more. Each page explains how to use the live directory filters.
+          Choose a category to open its filtered directory and guide.
         </p>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {categories.map((cat) => (
             <Link
               key={cat.slug}
-              href={`/cams/${cat.slug}`}
+              href={`/${cat.slug}`}
               className="rounded-xl border border-card-border bg-card px-4 py-4 text-center text-sm font-semibold transition hover:border-accent hover:bg-accent-soft"
             >
               {cat.name}
@@ -79,16 +39,16 @@ export default function HomePage() {
         <h2 className="mb-3 text-xl font-bold">Quick picks</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border border-card-border p-4">
-            <p className="mb-1 text-sm font-semibold">Best overall free sex cams</p>
+            <p className="mb-1 text-sm font-semibold">Chaturbate</p>
             <p className="mb-3 text-xs text-muted">
-              Huge public rooms and constant activity on Chaturbate.
+              Open a current room through the Chaturbate feed.
             </p>
             <AffiliateCta slug="chaturbate" label="Open Chaturbate" />
           </div>
           <div className="rounded-xl border border-card-border p-4">
-            <p className="mb-1 text-sm font-semibold">Strong for Europe</p>
+            <p className="mb-1 text-sm font-semibold">BongaCams</p>
             <p className="mb-3 text-xs text-muted">
-              Good model quality and private show tools on BongaCams.
+              Open a current room through the BongaCams feed.
             </p>
             <AffiliateCta slug="bongacams" label="Open BongaCams" />
           </div>
@@ -97,13 +57,17 @@ export default function HomePage() {
 
       <section className="prose-invert max-w-none space-y-3 text-sm leading-relaxed text-muted">
         <h2 className="text-xl font-bold text-foreground">
-          How we rank webcam sites
+          How to compare webcam platforms
         </h2>
         <p>
-          We score platforms on free public room quality, model variety, stream reliability, payment clarity, mobile experience, and support. Rankings are editorial and updated as platforms change. Affiliate relationships do not buy higher placement.
+          Compare services using their live room feeds, available filters and
+          the terms shown on each provider’s own site. Live room cards are
+          sorted using provider-supplied audience or rating data where
+          available. Some outgoing links are affiliate links, but commissions
+          do not determine which room is shown first.
         </p>
         <p>
-          The live directory shows current models from Chaturbate, BongaCams and LiveJasmin. Availability changes frequently. Always use platforms that verify models are 18+. Read our{" "}
+          Always use platforms that verify models are 18+. Read our{" "}
           <Link href="/affiliate-disclosure" className="text-accent">
             affiliate disclosure
           </Link>{" "}
