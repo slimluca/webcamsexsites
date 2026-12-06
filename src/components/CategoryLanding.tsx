@@ -1,5 +1,4 @@
 import LiveDirectory from "@/components/LiveDirectory";
-import Link from "next/link";
 import { affiliateSites, type AffiliateSite } from "@/lib/affiliates";
 import { categories, type Category } from "@/lib/categories";
 import SiteCard from "@/components/SiteCard";
@@ -10,7 +9,7 @@ export default function CategoryLanding({ category }: { category: Category }) {
     <article className="space-y-8">
       <header className="space-y-3">
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">Adult live cam category</p>
-        <h1 className="text-3xl font-black tracking-tight">{category.title}</h1>
+        <h1 className="text-3xl font-black tracking-tight">{category.name} Live Sex Cams</h1>
         <p className="max-w-2xl text-muted">{category.description}</p>
         <div className="flex flex-wrap gap-3 pt-1">
           <AffiliateCta slug="chaturbate" categorySlug={category.slug} label="Browse Chaturbate rooms" />
@@ -29,9 +28,12 @@ export default function CategoryLanding({ category }: { category: Category }) {
       </section>
 
       <section className="live-panel space-y-4 text-base leading-relaxed text-muted">
-        <h2 className="text-xl font-bold text-foreground">About {category.name} live cams</h2>
-        {category.editorial.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-        <p>Listings are provided by the connected platforms and availability can change at any time. Some links are affiliate links, which may earn this site a commission at no extra cost to you. See our <Link href="/affiliate-disclosure" className="text-accent underline">affiliate disclosure</Link>.</p>
+        <h2 className="text-xl font-bold text-foreground">The mood of {category.name} live cams</h2>
+        <p>{category.hook}</p>
+        <h2 className="pt-3 text-xl font-bold text-foreground">What the {category.tag} cam tag means</h2>
+        {category.editorial.slice(0, 1).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        <h2 className="pt-3 text-xl font-bold text-foreground">Find a live room that fits your style</h2>
+        {category.editorial.slice(1).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       </section>
     </article>
   );

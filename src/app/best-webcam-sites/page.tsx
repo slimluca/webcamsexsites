@@ -6,9 +6,9 @@ import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Live Webcam Sites Compared: Chaturbate, BongaCams & LiveJasmin",
+  title: "Best Webcam Sites Compared",
   description:
-    "Compare live adult webcam platforms, browse current rooms and see how Chaturbate, BongaCams and LiveJasmin differ. Affiliate links are disclosed.",
+    "Compare Chaturbate, BongaCams and LiveJasmin for live sex cams, room discovery and paid options. Browse adult listings and read the platform guides.",
   path: "/best-webcam-sites",
 });
 

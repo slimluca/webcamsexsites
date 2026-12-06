@@ -6,6 +6,60 @@ export type Category = {
   description: string;
   keywords: string[];
   editorial: string[];
+  hook: string;
+};
+
+const categoryHooks: Record<string, string> = {
+  milfs: "Browse confident mature women, knowing smiles and unhurried flirtation. MILF rooms range from playful conversation to polished adult webcam performances; the live room description tells you the mood each creator has chosen today.",
+  analgrannies: "This niche pairs a mature, self-assured presentation with a boldly named adult cam tag. Expect the category to vary from cheeky teasing and conversation to more daring room themes, always guided by each performer’s own description and limits.",
+  asian: "Explore a broad mix of adult Asian webcam styles, from warm conversation and coy glances to confident, camera-ready performances. The tag spans many cultures and personalities, so let each creator’s own profile set the scene.",
+  couples: "Couples rooms can bring shared chemistry, playful glances and two distinct personalities into one live show. Some broadcasts feel relaxed and chatty; others build a more teasing atmosphere together. Check who is live and what the pair welcomes in their room.",
+  mature: "Mature adult performers bring their own mix of confidence, experience and presence to live rooms. Browse for poised conversation, knowing flirtation and grown-up glamour, then follow the creator’s description to find the tone of the current show.",
+  trans: "Find adult trans performers presenting themselves with confidence, glamour and individual style. Every room has its own energy, from easy conversation to playful, seductive teasing. Use each creator’s name and profile rather than assumptions about identity.",
+  fetish: "Fetish cam rooms explore adult interests through atmosphere, styling and roleplay. Browse for a theme that catches your eye, then read the creator’s own room notes: the best match is the one whose stated style and boundaries suit your mood.",
+  italian: "Italian-tagged live rooms can add a distinctly expressive, flirtatious feel to adult webcam browsing. Look for Italian conversation, playful charm and confident performance, while checking each profile to see which language the creator is using now.",
+  "south-africa": "Discover adult live rooms associated with South Africa, from friendly conversation to confident, camera-ready flirtation. The tag is a browsing signal rather than a location guarantee; each creator’s public profile gives the context they choose to share.",
+  women: "Browse adult women live on camera, with styles ranging from warm, playful chat to bold glamour and teasing performances. Open a room to see the creator’s current mood, profile and welcome message before choosing how to take part.",
+  men: "Explore adult male webcam performers with individual looks, personalities and show styles. Some rooms centre on relaxed conversation, others on confident presentation and flirtation; check the current room notes to find the atmosphere you want.",
+  group: "Group rooms bring several adult performers into a shared live setting, creating a different rhythm from a solo show or a duo. Browse for lively interaction and changing perspectives, and check the room description to see who is participating.",
+  gay: "Find adult gay male cam rooms with a range of personalities, styles and levels of flirtation. From friendly conversation to more confident on-camera teasing, each performer sets the tone; use the room’s own details to find a comfortable match.",
+  lesbian: "Browse adult women’s rooms tagged lesbian, from easygoing conversation and playful chemistry to more seductive performances. Every creator brings a different style, so the live profile and room welcome are the best guide to its current mood.",
+  "hot-flirt": "Hot Flirt rooms put conversation, eye contact and playful anticipation at the centre of the experience. Browse for a creator whose energy feels inviting, then let the room’s live chat and description show whether the chemistry suits you.",
+  "soul-mate": "Soul Mate rooms lean into warm conversation, attention and a more personal-feeling flirt. The label is a theme, not a promise of a relationship; browse for a welcoming presenter and enjoy the connection at the pace they set.",
+  hd: "HD live cams make expressions, lighting and the details of a performance easier to see when the source stream supports it. Browse adult rooms with an HD label, then check the actual player and connection quality on the host platform.",
+  new: "Discover newly listed adult cam rooms and creators building their live presence. New channels can feel spontaneous and full of first impressions; check the profile and current broadcast, since provider labels and availability can change quickly.",
+  ebony: "Explore adult ebony-tagged rooms featuring creators with distinct styles, from poised glamour to playful, confident flirtation. The category is only a discovery label; each performer’s profile and live presentation offer the detail that makes a room their own.",
+  blonde: "Browse blonde adult cam performers across a range of looks and personalities, from bright, playful charm to polished, sultry glamour. Hair colour is just one detail; the live room reveals the creator’s own style and mood.",
+  brunette: "Brunette-tagged rooms bring together adult creators with varied looks and personalities. Browse for relaxed charm, confident glamour or a teasing smile, and use the live profile to see what each performer is sharing today.",
+  latina: "Discover Latina-tagged adult webcam rooms with a wide range of personalities, presentation and conversation styles. Browse for warm, expressive energy or confident flirtation, while letting each creator’s own profile—not a regional label—tell their story.",
+  redhead: "Redhead cam rooms pair a memorable look with a broad mix of adult performance styles, from playful chat to striking, self-assured glamour. Open a live room to see how each creator makes the look and atmosphere their own.",
+  petite: "Petite-tagged adult rooms bring together creators with a smaller-stature presentation and individual, grown-up styles. Browse for playful charm, elegant glamour or a teasing on-camera presence; the category says nothing about age, which is always adult.",
+  curvy: "Explore curvy adult cam rooms celebrating expressive style, confident presence and creators who choose this body-positive tag. Browse for warm conversation, bold glamour or teasing energy, and let the performer’s own profile guide your choice.",
+  feet: "Feet-tagged adult rooms focus attention on footwear, styling and camera framing, with creators choosing their own approach to the theme. Browse for a look that appeals, then check the room description for what is actually part of the current show.",
+  cosplay: "Cosplay rooms bring adult performers’ costumes, characters and playful presentation into live webcam shows. Some lean into a recognisable look; others use roleplay to create an original mood. Check each creator’s description for the character and style they have chosen.",
+  roleplay: "Adult roleplay rooms use a character, setting or shared premise to give a live show a playful narrative. Browse for a theme that sparks your imagination, then follow the performer’s room notes and boundaries as the scene unfolds.",
+  fit: "Fit-tagged adult cam rooms feature athletic presentation, movement and confident on-camera energy. Browse for a creator whose style feels lively or polished, and check the live stream rather than assuming a tag defines the whole show.",
+  natural: "Natural-style adult rooms favour an understated, relaxed presentation over a heavily styled look. Browse for easy conversation, unforced charm and a more casual camera presence; each creator defines what natural means for their own channel.",
+  shy: "Shy-tagged rooms often centre on softer energy, tentative smiles and gradual, playful interaction. Every adult creator sets a different pace, so start with a friendly greeting and let the room’s welcome guide how to join the conversation.",
+  heels: "Heels-tagged rooms bring footwear and styling into the visual focus, from elegant glamour to a more daring look. Browse the live cards for a style that catches your eye, then check the current stream and creator notes for the full picture.",
+  stockings: "Stockings rooms spotlight hosiery and styling as part of an adult performer’s chosen look. Explore different colours, textures and presentation styles, knowing outfits can change during a live show and the creator’s current description is the best guide.",
+  "big-boobs": "Browse adult rooms using a big-boobs appearance tag, with performers bringing their own glamour, confidence and camera style. The label is broad; room profiles and live presentation are better guides to each creator’s look and personality.",
+  lovense: "Interactive-toy rooms can make a live show feel more responsive when the creator has enabled that feature. Browse for performers who list connected-device interaction, then check the host platform’s controls and room notes to see what is active.",
+  tattoo: "Tattoo-tagged adult rooms bring body art and personal style into the frame, from subtle details to bold designs. Browse for creators whose look draws you in, and let their profile or conversation explain the artwork if they choose to share.",
+  piercings: "Piercing-tagged rooms feature adult creators whose jewellery and styling add a distinctive visual detail. Camera angles and lighting can change what is visible, so explore the current stream and follow the creator’s own cues about their look.",
+  solo: "Solo rooms put one adult performer at the centre of the camera, giving the broadcast a direct, personal focus. Browse for a style that suits you, from relaxed conversation to confident teasing, and read the room notes before interacting.",
+  smokers: "Smokers is a provider-supplied adult room tag for viewers browsing that specific theme. Listings and presentation vary; check the host’s current description and local rules before opening a room, and never assume a tag means a particular activity is happening now.",
+  tease: "Tease rooms play with anticipation, eye contact and a slow-building flirtatious mood. Browse for an adult performer whose timing and personality appeal, then enjoy the show at the pace they choose and follow the room’s stated boundaries.",
+  hairy: "Hairy-tagged adult rooms highlight a natural body-hair look that performers may present in very different ways. Browse for creators whose confidence and style appeal to you, without treating one appearance tag as a complete picture of the person.",
+  bigass: "Big Ass rooms use an adult appearance tag for a particular look, while each performer brings a different personality and show style. Browse for confident glamour or playful teasing, and check the actual room rather than relying on a thumbnail alone.",
+  bigtits: "Big Tits-tagged adult rooms bring a bold, glamorous look to live cam browsing. Performers vary in style and personality, from playful chat to self-assured teasing; the live stream and profile show more than a category label can.",
+  smalltits: "Small Tits rooms use a body-description tag chosen or supplied by the platform. Browse for adult creators with a range of looks and camera styles, and keep the focus on each performer’s presentation rather than assumptions from a label.",
+  erotic: "Erotic live cams focus on sensual presentation, suggestive atmosphere and adult flirtation. Browse for the lighting, style and performer that fit your mood, then check the live room’s description to understand what the creator welcomes.",
+  pov: "POV rooms use a closer camera perspective to create a more direct-feeling adult broadcast. Framing and interaction vary by performer, so browse the previews, open the host room and follow its description before choosing a paid feature.",
+  findom: "Findom rooms use financial-dominance roleplay as an adult fantasy theme, often built around confident direction and playful power dynamics. Keep it firmly within the platform’s stated rules and your own spending limits; roleplay is not real financial advice or an obligation.",
+  mistress: "Mistress rooms centre on an adult performer’s confident, commanding persona and a deliberately seductive power dynamic. The tone can range from playful authority to polished roleplay; read the room description and respect the creator’s boundaries.",
+  smile: "Smile-tagged rooms are a lighter way to browse adult performers whose warmth and expression are part of their appeal. Look for an inviting smile, easy conversation and playful chemistry, then see how the creator’s personality comes through live.",
+  "lovense-lush": "Lovense Lush-tagged rooms focus on a specific interactive-device label supplied by the provider. When a creator enables toy interaction, the broadcast may respond to viewer participation; check the official room controls, compatibility notes and any costs first.",
 };
 
 const category = (
@@ -16,7 +70,13 @@ const category = (
   keywords: string[],
   editorial: string[],
   tag = slug,
-): Category => ({ slug, tag, name, title, description, keywords, editorial });
+): Category => ({
+  slug, tag, name, title,
+  description: `Browse ${name} live sex cams and adult porn shows on Chaturbate, BongaCams and LiveJasmin. Filter current rooms by provider, tag and model gender.`,
+  keywords: [...new Set([`live ${name.toLowerCase()} cams`, `${name.toLowerCase()} live sex cams`, `adult ${name.toLowerCase()} webcam rooms`, ...keywords])],
+  editorial,
+  hook: categoryHooks[slug] ?? `Explore adult ${name.toLowerCase()} live cams, with each creator bringing a distinct look, personality and on-camera mood. Browse current rooms, check the live profile and choose the style that feels right for you.`,
+});
 
 /**
  * Each slug is a standalone URL and maps directly to a normalized provider

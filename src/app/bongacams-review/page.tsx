@@ -6,9 +6,9 @@ import AffiliateCta from "@/components/AffiliateCta";
 const site = getSiteBySlug("bongacams")!;
 
 export const metadata: Metadata = buildMetadata({
-  title: "BongaCams Review 2026 — Pros, Cons & Verdict",
+  title: "BongaCams Review: Live Cams",
   description:
-    "Honest BongaCams review: free rooms, private shows, token purchases and what to check before spending.",
+    "Explore BongaCams live sex cams in this practical review of public rooms, tokens and private shows. Check current listings and provider terms before spending.",
   path: "/bongacams-review",
 });
 

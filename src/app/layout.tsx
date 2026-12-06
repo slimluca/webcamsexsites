@@ -8,7 +8,7 @@ import { buildMetadata, siteName } from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: "Live Adult Webcam Directory and Platform Reviews",
+    title: "Live Sex Cam Directory",
     path: "/",
   }),
   metadataBase: new URL("https://webcamsexsites.com"),

@@ -5,9 +5,9 @@ import AffiliateCta from "@/components/AffiliateCta";
 import SiteCard from "@/components/SiteCard";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Free Webcam Sex Sites — Watch Live Without Paying",
+  title: "Free Live Sex Cams",
   description:
-    "Best free webcam sex sites with real public rooms. No signup required to watch on many platforms. Compare free live cam options for 2026.",
+    "Find free live sex cams and adult public rooms on Chaturbate and BongaCams. Compare what you can watch at no cost and check paid features on each platform.",
   path: "/free-webcam-sex-sites",
 });
 

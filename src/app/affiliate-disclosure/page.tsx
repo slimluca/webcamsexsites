@@ -3,7 +3,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Affiliate Disclosure",
-  description: "How WebcamSexSites.com earns commissions from affiliate links.",
+  description: "See how referral links on WebcamSexSites.com work, when this adult webcam directory may earn a commission and where tracked links appear.",
   path: "/affiliate-disclosure",
 });
 

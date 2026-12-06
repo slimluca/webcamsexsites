@@ -3,7 +3,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Terms of Use",
-  description: "Terms of use for WebcamSexSites.com",
+  description: "Review the terms for using WebcamSexSites.com, including changing live listings, adult-only access, provider links and platform-controlled room features.",
   path: "/terms",
 });
 

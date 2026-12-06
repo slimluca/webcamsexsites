@@ -4,9 +4,9 @@ import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
 
 export const metadata: Metadata = buildMetadata({
-  title: "LiveJasmin Live Cam Guide: Browse Rooms and Categories",
+  title: "LiveJasmin Review: Live Cams",
   description:
-    "Explore LiveJasmin live rooms through a location-aware directory. Learn how to browse categories, check availability and follow tracked partner links.",
+    "Browse LiveJasmin adult live cams and learn how to check room previews, availability and paid options. Compare categories before opening a live room.",
   path: "/livejasmin-review",
 });
 

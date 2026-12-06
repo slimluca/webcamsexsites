@@ -6,9 +6,9 @@ import AffiliateCta from "@/components/AffiliateCta";
 const site = getSiteBySlug("chaturbate")!;
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chaturbate Review 2026 — Pros, Cons & Verdict",
+  title: "Chaturbate Review: Live Cams",
   description:
-    "Honest Chaturbate review: free public shows, tokens, mobile app, pros and cons. Is Chaturbate still the best free live cam site in 2026?",
+    "Read our Chaturbate review of live sex cams, free public rooms, tokens and private shows. Learn what to check in room listings before you join or spend.",
   path: "/chaturbate-review",
 });
 

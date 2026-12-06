@@ -3,9 +3,9 @@ import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chaturbate vs BongaCams: Live Rooms, Access and Pricing",
+  title: "Chaturbate vs BongaCams",
   description:
-    "Compare Chaturbate and BongaCams by browsing current channels and checking public room access, private session terms and token costs.",
+    "Compare Chaturbate and BongaCams live sex cams, public room access, tokens and private shows. Browse current adult listings and check each platform’s terms.",
   path: "/chaturbate-vs-bongacams",
 });
 

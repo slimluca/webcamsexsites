@@ -5,9 +5,9 @@ import { categories } from "@/lib/categories";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Adult Live Cam Categories and Provider Tags",
+  title: "Live Sex Cam Categories",
   description:
-    "Browse adult live webcam categories by provider tag, including MILFs, mature rooms, couples, Asian, fetish, HD and more. Each category has its own URL.",
+    "Explore MILF, Asian, couples, fetish, HD and other live sex cam categories. Open a dedicated adult webcam page to browse current rooms by provider tag and gender.",
   path: "/cams",
 });
 

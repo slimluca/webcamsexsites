@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = getCategoryBySlug(slug);
   if (!category) return {};
   return {
-    ...buildMetadata({ title: category.title, description: category.description, path: `/${category.slug}` }),
+    ...buildMetadata({ title: `${category.name} Live Sex Cams`, description: category.description, path: `/${category.slug}` }),
     keywords: category.keywords,
   };
 }

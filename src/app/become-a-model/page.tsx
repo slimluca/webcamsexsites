@@ -3,9 +3,9 @@ import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Become a Webcam Model — Official Platform Sign-Up Links",
+  title: "Become a Webcam Model",
   description:
-    "Find official creator registration pages for Chaturbate, BongaModels and LiveJasmin. Review each platform’s requirements and age verification before applying.",
+    "Find official webcam model sign-up links for Chaturbate, BongaCams and LiveJasmin. Review each adult platform’s eligibility rules before applying.",
   path: "/become-a-model",
 });
 

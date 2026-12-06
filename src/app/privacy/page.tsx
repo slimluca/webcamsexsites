@@ -3,7 +3,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Privacy Policy",
-  description: "Privacy policy for WebcamSexSites.com",
+  description: "Read privacy information for WebcamSexSites.com, including the age gate, live listing feeds and outbound referral links used by this adult directory.",
   path: "/privacy",
 });
 
