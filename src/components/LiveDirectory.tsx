@@ -68,7 +68,9 @@ export default function LiveDirectory({ category = "", home = false, categoryRou
   ).flat();
   const start = roomPage * pageSize;
   const unavailable = visibleFeeds.filter(feed => feed.status === "unavailable");
-  const availableTags = [...new Set(visibleFeeds.flatMap(feed => feed.rooms.flatMap(room => room.tags)))].sort();
+  // Do not surface provider tags that use youth-coded sexual labels in this adults-only directory.
+  const excludedYouthCodedTag = /teen|young|student|school/i;
+  const availableTags = [...new Set(visibleFeeds.flatMap(feed => feed.rooms.flatMap(room => room.tags)))].filter(value => !excludedYouthCodedTag.test(value)).sort();
   return (
     <section className="live-panel space-y-4" aria-labelledby="live-title">
       {home ? <h1 id="live-title" className="directory-title">Live Sex Cams Directory</h1> : <h2 id="live-title" className="directory-title">Live directory</h2>}
