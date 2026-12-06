@@ -147,8 +147,41 @@ body {
   box-shadow: 0 2px 16px #20a2ff66;
 }
 
-.glass-brand { font-size: clamp(.95rem, 2vw, 1.35rem); font-weight: 850; white-space: nowrap; }
-.glass-brand span { color: #7ae7ff; text-shadow: 0 0 12px #23aaff; }
+.glass-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-width: 0;
+  color: #f4fbff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(2.3rem, 3.2vw, 3rem);
+  height: clamp(2.3rem, 3.2vw, 3rem);
+  filter: drop-shadow(0 0 9px #2abfff80);
+  transition: transform .2s ease, filter .2s ease;
+}
+.glass-brand:hover .brand-mark {
+  transform: translateY(-1px) scale(1.04);
+  filter: drop-shadow(0 0 13px #38d8ffb3);
+}
+.brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .28em;
+  font-size: clamp(.94rem, 1.65vw, 1.36rem);
+  font-weight: 850;
+  letter-spacing: -.035em;
+  line-height: 1;
+  text-shadow: 0 1px 0 #9fdcff40, 0 0 18px #35aaff25;
+}
+.brand-wordmark-accent {
+  color: #8cecff;
+  text-shadow: 0 0 13px #28baff82;
+}
 .glass-search { display: flex; max-width: 36rem; width: 100%; justify-self: center; }
 .glass-search input, .glass-search button {
   background: #0a3062;
