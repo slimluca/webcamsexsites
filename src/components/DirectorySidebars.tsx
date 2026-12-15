@@ -8,7 +8,7 @@ type CategoryNavItem = { slug: string; name: string; tag: string };
 
 const primaryLinks = [
   { href: "/", label: "Home", icon: "⌂" },
-  { href: "/cams", label: "Browse live", icon: "◉" },
+  { href: "/#live-title", label: "Browse live", icon: "◉" },
   { href: "/hd", label: "HD rooms", icon: "▣" },
   { href: "/new", label: "New rooms", icon: "✦" },
   { href: "/cams", label: "All categories", icon: "▦" },
@@ -67,7 +67,7 @@ export default function DirectorySidebars({ categories }: { categories: Category
       <div className="side-section-title"><span>Platforms</span><span className="side-live-dot" aria-hidden="true" /></div>
       <p className="side-panel-copy">Choose a provider to read its guide and review.</p>
       <nav aria-label="Platform reviews" className="side-platform-list">
-        {platforms.map(({ href, label, mark, detail }) => <NavLink key={href} href={href} active={pathname === href} className="side-platform-link"><span className="platform-monogram" aria-hidden="true">{mark}</span><span className="platform-link-copy"><strong>{label}</strong><small>{detail}</small></span><span className="side-chevron" aria-hidden="true">›</span></NavLink>)}
+        {platforms.map(({ href, label, mark, detail }) => <NavLink key={href} href={href} active={pathname === href} className="side-platform-link"><span className="platform-monogram" aria-hidden="true">{mark}</span><span className="platform-link-copy"><span className="platform-link-name">{label}</span><small>{detail}</small></span><span className="side-chevron" aria-hidden="true">›</span></NavLink>)}
       </nav>
       <div className="side-divider" />
       <p className="side-label">More to explore</p>
@@ -89,3 +89,4 @@ export default function DirectorySidebars({ categories }: { categories: Category
     </>
   );
 }
+

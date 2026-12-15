@@ -127,7 +127,7 @@ export default function LiveDirectory({ category = "", home = false, categoryRou
               <img src={room.image} alt="" width={320} height={180} loading="lazy" referrerPolicy="no-referrer" />
             )}
             <span className="block truncate px-3 pt-2 font-semibold">{room.name}</span>
-            <span className="room-meta"><b>● LIVE</b> {room.provider}</span>
+            <span className="room-meta"><span className="room-live-label">● LIVE</span> {room.provider}</span>
           </a>
         ))}
       </div>

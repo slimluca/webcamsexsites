@@ -23,5 +23,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "visual-browse-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites browse release" --notes "Standalone production package with category navigation improvements."
+          gh release create "visual-seo-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites SEO release" --notes "Standalone production package with SEO metadata and header improvements."
 

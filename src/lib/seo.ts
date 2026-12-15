@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const siteName = "Webcam Sex Sites";
 const siteUrl = "https://webcamsexsites.com";
 const defaultDescription =
-  "Browse live sex cams from Chaturbate, BongaCams and LiveJasmin. Search adult webcam rooms by channel, provider tag and model gender, then explore current listings.";
+  "Browse live sex cams on Chaturbate, BongaCams and LiveJasmin. Find current webcam rooms by platform, category or name.";
 
 export function buildMetadata({
   title,
