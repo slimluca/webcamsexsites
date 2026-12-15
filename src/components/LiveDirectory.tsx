@@ -27,14 +27,17 @@ export default function LiveDirectory({ category = "", home = false, categoryRou
     };
     const frame = requestAnimationFrame(() => {
       sync();
-      setSearch(new URLSearchParams(window.location.search).get("q") ?? "");
+      const query = new URLSearchParams(window.location.search);
+      setSearch(query.get("q") ?? "");
+      const platform = query.get("platform");
+      setProvider(providers.find(item => item.toLowerCase() === platform) ?? "All");
     });
     window.addEventListener("wss-age-confirmed", sync);
     return () => {
       cancelAnimationFrame(frame);
       window.removeEventListener("wss-age-confirmed", sync);
     };
-  }, []);
+  }, [category]);
   useEffect(() => {
     if (!allowed) return;
     const controller = new AbortController();

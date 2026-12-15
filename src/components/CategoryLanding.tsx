@@ -2,7 +2,6 @@ import LiveDirectory from "@/components/LiveDirectory";
 import { affiliateSites, type AffiliateSite } from "@/lib/affiliates";
 import { categories, type Category } from "@/lib/categories";
 import SiteCard from "@/components/SiteCard";
-import AffiliateCta from "@/components/AffiliateCta";
 
 export default function CategoryLanding({ category }: { category: Category }) {
   return (
@@ -12,9 +11,12 @@ export default function CategoryLanding({ category }: { category: Category }) {
         <h1 className="text-3xl font-black tracking-tight">{category.name} Live Sex Cams</h1>
         <p className="max-w-2xl text-muted">{category.description}</p>
         <div className="flex flex-wrap gap-3 pt-1">
-          <AffiliateCta slug="chaturbate" categorySlug={category.slug} label="Browse Chaturbate rooms" />
-          <AffiliateCta slug="bongacams" categorySlug={category.slug} label="Browse BongaCams rooms" />
-          <AffiliateCta slug="livejasmin" categorySlug={category.slug} label="Browse LiveJasmin rooms" />
+          {(["Chaturbate", "BongaCams", "LiveJasmin"] as const).map(provider => (
+            <a key={provider} href={`/${category.slug}?platform=${provider.toLowerCase()}#live-title`}
+              className="inline-flex items-center justify-center rounded-xl bg-accent px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-accent-hover">
+              Browse {provider} rooms
+            </a>
+          ))}
         </div>
       </header>
 
@@ -23,7 +25,7 @@ export default function CategoryLanding({ category }: { category: Category }) {
       <section>
         <h2 className="mb-4 text-xl font-bold">Browse this category by platform</h2>
         <div className="grid gap-5 md:grid-cols-3">
-          {affiliateSites.map((site: AffiliateSite) => <SiteCard key={site.id} site={site} categorySlug={category.slug} />)}
+          {affiliateSites.map((site: AffiliateSite) => <SiteCard key={site.id} site={site} />)}
         </div>
       </section>
 
