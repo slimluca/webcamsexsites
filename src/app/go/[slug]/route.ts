@@ -47,7 +47,7 @@ export async function GET(_request: Request, context: Ctx) {
     } catch {
       // A category may have no eligible rooms. Retry the general partner
       // route once, which still requires a validated affiliate destination.
-      if (categorySlug) return NextResponse.redirect(new URL(`/go/${slug}`, requestUrl), 302);
+      if (categorySlug) return new NextResponse(null, { status: 302, headers: { Location: `/go/${slug}`, "Cache-Control": "no-store" } });
       return NextResponse.json({ error: "Chaturbate tracked room link is temporarily unavailable." }, { status: 503 });
     }
   }
@@ -92,7 +92,7 @@ export async function GET(_request: Request, context: Ctx) {
     } catch {
       // A category may have no eligible rooms. Retry the general partner
       // route once, which still requires a validated affiliate destination.
-      if (categorySlug) return NextResponse.redirect(new URL(`/go/${slug}`, requestUrl), 302);
+      if (categorySlug) return new NextResponse(null, { status: 302, headers: { Location: `/go/${slug}`, "Cache-Control": "no-store" } });
       return NextResponse.json({ error: "BongaCams tracked room link is temporarily unavailable." }, { status: 503 });
     }
   }
@@ -145,7 +145,7 @@ export async function GET(_request: Request, context: Ctx) {
     } catch {
       // A category may have no eligible rooms. Retry the general partner
       // route once, which still requires a validated affiliate destination.
-      if (categorySlug) return NextResponse.redirect(new URL(`/go/${slug}`, requestUrl), 302);
+      if (categorySlug) return new NextResponse(null, { status: 302, headers: { Location: `/go/${slug}`, "Cache-Control": "no-store" } });
       return NextResponse.json({ error: "LiveJasmin tracked room link is temporarily unavailable." }, { status: 503 });
     }
   }
