@@ -31,6 +31,7 @@ export default function RootLayout({
       <body
         className="antialiased"
       >
+        <div className="site-edge-glow" aria-hidden="true" />
         <AgeGate />
         <Header />
         <div className="directory-shell">
