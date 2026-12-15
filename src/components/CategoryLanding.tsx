@@ -17,6 +17,7 @@ export default function CategoryLanding({ category }: { category: Category }) {
               label={`Browse ${provider} rooms`} />
           ))}
         </div>
+        <p className="text-xs text-muted">If a matching room is unavailable, a platform button may open another live room on that platform.</p>
       </header>
 
       <LiveDirectory category={category.tag} categoryRoutes={categories.map(({ slug, tag }) => ({ slug, tag }))} />

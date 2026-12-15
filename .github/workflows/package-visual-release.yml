@@ -27,5 +27,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "affiliate-audit-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites affiliate links release" --notes "Standalone production package with affiliate button and category routing updates."
+          gh release create "affiliate-fallback-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites affiliate links release" --notes "Standalone production package with affiliate button and category routing updates."
 

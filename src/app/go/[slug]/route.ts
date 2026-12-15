@@ -45,6 +45,9 @@ export async function GET(_request: Request, context: Ctx) {
       }
       throw new Error("No tracked Chaturbate rooms available");
     } catch {
+      // A category may have no eligible rooms. Retry the general partner
+      // route once, which still requires a validated affiliate destination.
+      if (categorySlug) return NextResponse.redirect(new URL(`/go/${slug}`, requestUrl), 302);
       return NextResponse.json({ error: "Chaturbate tracked room link is temporarily unavailable." }, { status: 503 });
     }
   }
@@ -87,6 +90,9 @@ export async function GET(_request: Request, context: Ctx) {
       }
       throw new Error("No tracked BongaCams rooms available");
     } catch {
+      // A category may have no eligible rooms. Retry the general partner
+      // route once, which still requires a validated affiliate destination.
+      if (categorySlug) return NextResponse.redirect(new URL(`/go/${slug}`, requestUrl), 302);
       return NextResponse.json({ error: "BongaCams tracked room link is temporarily unavailable." }, { status: 503 });
     }
   }
@@ -137,6 +143,9 @@ export async function GET(_request: Request, context: Ctx) {
       }
       throw new Error("No eligible LiveJasmin rooms available");
     } catch {
+      // A category may have no eligible rooms. Retry the general partner
+      // route once, which still requires a validated affiliate destination.
+      if (categorySlug) return NextResponse.redirect(new URL(`/go/${slug}`, requestUrl), 302);
       return NextResponse.json({ error: "LiveJasmin tracked room link is temporarily unavailable." }, { status: 503 });
     }
   }
