@@ -27,5 +27,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "visual-glow-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites logo release" --notes "Standalone production package with platform logos and a blue edge glow."
+          gh release create "affiliate-audit-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites affiliate links release" --notes "Standalone production package with affiliate button and category routing updates."
 

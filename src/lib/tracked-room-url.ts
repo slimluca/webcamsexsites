@@ -13,7 +13,7 @@ export function trackedRoomUrl(value: unknown, provider: "Chaturbate" | "BongaCa
       : process.env.AWE_PS_ID || "";
     const keys = provider === "Chaturbate" ? ["campaign", "wm"]
       : provider === "BongaCams" ? ["c"]
-      : ["params[psid]", "psid"];
+      : ["params[psid]", "prm[psid]", "psid"];
     return expected && keys.some(key => url.searchParams.get(key) === expected) ? url.href : "";
   } catch { return ""; }
 }
