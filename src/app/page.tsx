@@ -67,11 +67,7 @@ export default function HomePage() {
           do not determine which room is shown first.
         </p>
         <p>
-          Always use platforms that verify models are 18+. Read our{" "}
-          <Link href="/affiliate-disclosure" className="text-accent">
-            affiliate disclosure
-          </Link>{" "}
-          for how we make money.
+          Always use platforms that verify models are 18+.
         </p>
       </section>
     </div>

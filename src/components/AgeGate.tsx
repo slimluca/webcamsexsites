@@ -73,7 +73,7 @@ export default function AgeGate() {
           </button>
         </div>
         <p className="mt-6 text-xs text-muted">
-          Affiliate disclosure: we may earn commissions from links on this site.
+          We may earn commissions from links on this site.
         </p>
       </div>
     </div>

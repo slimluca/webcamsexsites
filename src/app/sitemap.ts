@@ -15,7 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/become-a-model",
     "/privacy",
     "/terms",
-    "/affiliate-disclosure",
   ];
 
   const lastModified = new Date("2026-12-06");

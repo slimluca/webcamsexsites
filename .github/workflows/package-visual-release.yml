@@ -23,4 +23,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "visual-silk-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites silk background release" --notes "Standalone production package for the silk background and translucent panels."
+          gh release create "visual-navigation-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites navigation release" --notes "Standalone production package for the navigation and disclosure link cleanup."

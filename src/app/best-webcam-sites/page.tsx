@@ -60,7 +60,7 @@ export default function BestWebcamSitesPage() {
       <p className="text-xs leading-relaxed text-muted">
         We may earn a commission when you follow a partner link. This does not
         change the live room sorting, which uses provider-supplied popularity or
-        rating data where available. See our <Link href="/affiliate-disclosure" className="text-accent underline">affiliate disclosure</Link>.
+        rating data where available.
       </p>
 
       <div className="grid gap-5 md:grid-cols-3">

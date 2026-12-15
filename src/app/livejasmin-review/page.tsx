@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
 
@@ -27,7 +26,7 @@ export default function LiveJasminReviewPage() {
         <h2 className="text-xl font-bold text-foreground">Public browsing and paid options</h2>
         <p>Room access, previews, private sessions and other paid features are set by LiveJasmin and by individual performers. Check the platform’s current description and pricing before you choose a paid option. WebcamSexSites.com does not set those prices and cannot promise that a specific room or feature will remain available.</p>
         <h2 className="text-xl font-bold text-foreground">Affiliate links</h2>
-        <p>Some links on this page are affiliate links. If you follow one, it may take you to a currently available room through the partner feed, and WebcamSexSites.com may earn a commission. Affiliate arrangements do not guarantee a performer’s quality, availability or suitability. Read our <Link href="/affiliate-disclosure" className="text-accent underline">affiliate disclosure</Link> for more information.</p>
+        <p>Some links on this page are affiliate links. If you follow one, it may take you to a currently available room through the partner feed, and WebcamSexSites.com may earn a commission. Affiliate arrangements do not guarantee a performer’s quality, availability or suitability.</p>
       </section>
 
       <section className="space-y-3 text-sm leading-relaxed text-muted">

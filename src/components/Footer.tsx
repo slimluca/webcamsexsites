@@ -37,11 +37,6 @@ export default function Footer() {
                 Become a model
               </Link>
             </li>
-            <li>
-              <Link href="/affiliate-disclosure" className="hover:text-accent">
-                Affiliate Disclosure
-              </Link>
-            </li>
           </ul>
         </div>
         <div>

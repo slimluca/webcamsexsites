@@ -31,7 +31,10 @@ export default function Header() {
         <input type="search" name="q" aria-label="Search live channels" placeholder="Search live channels…" required />
         <button type="submit" aria-label="Submit search">⌕</button>
       </form>
-      <Link className="live-chip" href="/cams">Categories</Link>
+      <nav className="header-actions" aria-label="Quick links">
+        <Link className="live-chip" href="/cams">Categories</Link>
+        <Link className="live-chip header-model-link" href="/become-a-model">Become a model</Link>
+      </nav>
     </header>
   );
 }

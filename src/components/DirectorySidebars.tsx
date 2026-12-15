@@ -73,7 +73,6 @@ export default function DirectorySidebars({ categories }: { categories: Category
       <p className="side-label">More to explore</p>
       <nav aria-label="More directory guides" className="side-link-list side-compact-links">
         <NavLink href="/cams" active={pathname === "/cams"}>Browse every category<span className="side-chevron" aria-hidden="true">›</span></NavLink>
-        <NavLink href="/affiliate-disclosure" active={pathname === "/affiliate-disclosure"}>How links work<span className="side-chevron" aria-hidden="true">›</span></NavLink>
       </nav>
       <div className="side-age-note"><span aria-hidden="true">18+</span><p>For adults only. Listings and availability come from the platforms and can change at any time.</p></div>
     </>

@@ -18,7 +18,7 @@ export default function TermsPage() {
       <p>The hosting platform manages access to its rooms, account registration and any purchases made there. Review its current terms, prices and room rules before agreeing to a charge. For billing questions, contact the provider that processed the payment. For questions about chat restrictions or an account decision, use the support or reporting tools on that platform.</p>
       <p>The Become a Model page links to external applications. Each platform decides which documents it requires, whether to approve an account and how it handles creator payments. Use the platform’s application process to send any documents it requests. This directory does not approve accounts or set broadcaster earnings.</p>
       <h2 className="text-xl font-bold text-foreground">Affiliate links</h2>
-      <p>Some links are tracked referrals. This site may receive a commission if a referral meets the partner’s conditions. Read the affiliate disclosure for details on how the viewer and creator links are used.</p>
+      <p>Some links are tracked referrals. This site may receive a commission if a referral meets the partner’s conditions.</p>
       {/* Owner review before publishing: confirm operator identity, contact details, and any jurisdiction-specific terms. */}
     </article>
   );

@@ -16,15 +16,13 @@ const platforms = [
       "Create a Chaturbate account, then complete broadcaster registration and identity verification before streaming.",
     href: "https://chaturbate.com/in/?tour=NwNd&campaign=LnrJ2&track=default",
     label: "Start Chaturbate registration",
-    tracking: "Affiliate link",
   },
   {
     name: "BongaCams",
     summary:
-      "Use this referral registration link to apply to join BongaCams as a model. Review the platform’s current eligibility, identity checks and creator terms before applying.",
+      "Apply to join BongaCams as a model. Review the platform’s current eligibility, identity checks and creator terms before applying.",
     href: "https://bongacash.com/model-ref?c=777510",
     label: "Register with BongaCams",
-    tracking: "Referral link",
   },
   {
     name: "LiveJasmin",
@@ -32,7 +30,6 @@ const platforms = [
       "Apply through LiveJasmin’s creator sign-up page. The platform will guide you through its eligibility and verification steps.",
     href: "https://ctwmsg.com/?siteId=npc&pageName=signup&prm[refererid]=affil28",
     label: "Apply to LiveJasmin",
-    tracking: "Referral link",
   },
 ];
 
@@ -59,9 +56,7 @@ export default function BecomeAModelPage() {
               <div className="max-w-2xl">
                 <div className="mb-2 flex flex-wrap items-center gap-2">
                   <h2 className="text-xl font-bold">{platform.name}</h2>
-                  <span className="rounded-full border border-sky-300/30 bg-sky-300/10 px-2.5 py-1 text-xs text-sky-100">
-                    {platform.tracking}
-                  </span>
+                  
                 </div>
                 <p className="text-sm leading-relaxed text-muted">
                   {platform.summary}
@@ -95,10 +90,7 @@ export default function BecomeAModelPage() {
           carefully and contact its support team for questions about creator
           accounts.
         </p>
-        <p>
-          Browse live channels on the <Link href="/cams" className="text-sky-300 underline">directory</Link>,
-          or see our <Link href="/affiliate-disclosure" className="text-sky-300 underline">affiliate disclosure</Link>.
-        </p>
+        <p>Browse live channels on the <Link href="/cams" className="text-sky-300 underline">directory</Link>.</p>
       </section>
       <section className="live-panel directory-editorial space-y-3">
         <h2>Prepare before applying to a webcam platform</h2>
