@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { isIP } from "node:net";
+import { trackedRoomUrl } from "@/lib/tracked-room-url";
 import { getAffiliateRedirect } from "@/lib/affiliates";
 import { getCategoryBySlug } from "@/lib/categories";
 import { jasminCategories } from "@/lib/live";
@@ -39,7 +40,7 @@ export async function GET(_request: Request, context: Ctx) {
         .filter(room => categorySlug !== "hd" || room.is_hd === true);
       matchingRooms.sort((a, b) => Number(b.num_users ?? 0) - Number(a.num_users ?? 0));
       for (const room of matchingRooms) {
-        const destination = safeAffiliateUrl(room.chat_room_url_revshare, ["chaturbate.com"]);
+        const destination = trackedRoomUrl(room.chat_room_url_revshare, "Chaturbate");
         if (destination) return NextResponse.redirect(destination, 302);
       }
       throw new Error("No tracked Chaturbate rooms available");
@@ -80,7 +81,7 @@ export async function GET(_request: Request, context: Ctx) {
         for (const model of selectedModels) {
           const status = String(model.status).toLowerCase();
           if (model.status === false || ["false", "0", "offline", "off"].includes(status)) continue;
-          const destination = safeAffiliateUrl(model.chat_url, ["bongacams.com", "bngprm.com", "bongacams.xxx"]);
+          const destination = trackedRoomUrl(model.chat_url, "BongaCams");
           if (destination) return NextResponse.redirect(destination, 302);
         }
       }
@@ -131,7 +132,7 @@ export async function GET(_request: Request, context: Ctx) {
           const modelTags = Array.isArray(model.tags) ? model.tags.map(String) : Object.keys(model.tags && typeof model.tags === "object" ? model.tags as object : {});
           if (![modelCategory, ...modelTags].some(value => normalizeTag(value).startsWith(normalizedTag))) continue;
         }
-        const destination = safeAffiliateUrl(model.chatRoomUrl, ["awempire.com", "livejasmin.com", "ctwmsg.com"]);
+        const destination = trackedRoomUrl(model.chatRoomUrl, "LiveJasmin");
         if (destination) return NextResponse.redirect(destination, 302);
       }
       throw new Error("No eligible LiveJasmin rooms available");
@@ -147,17 +148,6 @@ export async function GET(_request: Request, context: Ctx) {
   }
 
   return NextResponse.redirect(url, 302);
-}
-
-function safeAffiliateUrl(value: unknown, hosts: string[]) {
-  if (typeof value !== "string") return "";
-  try {
-    const parsed = new URL(value.startsWith("//") ? `https:${value}` : value);
-    if (parsed.protocol !== "https:" || parsed.username || parsed.password) return "";
-    return hosts.some(host => parsed.hostname === host || parsed.hostname.endsWith(`.${host}`)) ? parsed.href : "";
-  } catch {
-    return "";
-  }
 }
 
 function normalizeTag(value: string) {

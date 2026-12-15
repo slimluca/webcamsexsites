@@ -1,4 +1,5 @@
 import { isIP } from "node:net";
+import { trackedRoomUrl } from "@/lib/tracked-room-url";
 import { NextRequest, NextResponse } from "next/server";
 import { providers, jasminCategories, type Provider, type Room, type Feed } from "@/lib/live";
 
@@ -24,7 +25,7 @@ async function get(endpoint: string, params: Record<string, string>) {
   return await response.json() as unknown;
 }
 function room(provider: Provider, name: unknown, link: unknown, image: unknown, labels: string[], hosts: string[], popularity = 0): Room {
-  return { provider, name: str(name), url: url(link, hosts), image: url(image),
+  return { provider, name: str(name), url: trackedRoomUrl(link, provider) && url(link, hosts), image: url(image),
     tags: [...new Set(labels.map(t => t.toLowerCase().trim()).filter(t => t && t.length <= 50))], popularity };
 }
 const gender: Record<string, string> = { f: "women", m: "men", t: "trans", c: "couples", female: "women", male: "men", transgender: "trans", transsexual: "trans", girl: "women", boy: "men", couple: "couples", group: "couples" };
@@ -50,7 +51,7 @@ export async function GET(request: NextRequest) {
       else if (selected && !genderCodes[selected] && selected !== "new") params.tag = selected;
       const data = row(await get("https://chaturbate.com/api/public/affiliates/onlinerooms/", params));
       if (!Array.isArray(data.results)) throw new Error("Unexpected Chaturbate response");
-      return rows(data.results).map(r => room(provider, r.username, r.chat_room_url_revshare ?? r.chat_room_url, r.image_url_360x270 ?? r.image_url,
+      return rows(data.results).map(r => room(provider, r.username, r.chat_room_url_revshare, r.image_url_360x270 ?? r.image_url,
         [gender[str(r.gender)] ?? "", ...(r.is_hd === true ? ["hd"] : []), ...(r.is_new === true ? ["new"] : []), ...tags(r.tags)], ["chaturbate.com"], num(r.num_users)));
     }
     if (provider === "BongaCams") {
