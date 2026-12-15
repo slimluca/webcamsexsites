@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { AffiliateSite } from "@/lib/affiliates";
 import AffiliateCta from "./AffiliateCta";
+import PlatformLogo from "./PlatformLogo";
 
 export default function SiteCard({
   site,
@@ -13,6 +14,7 @@ export default function SiteCard({
     <article className="flex flex-col rounded-2xl border border-card-border bg-card p-5 shadow-sm transition hover:border-zinc-600">
       <div className="mb-3 flex items-start justify-between gap-3">
         <div>
+          <div className="mb-3"><PlatformLogo name={site.name as "Chaturbate" | "BongaCams" | "LiveJasmin"} /></div>
           <h3 className="text-lg font-bold">{site.name}</h3>
           <p className="mt-1 text-sm text-muted">{site.tagline}</p>
         </div>

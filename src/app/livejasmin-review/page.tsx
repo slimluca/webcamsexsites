@@ -1,3 +1,4 @@
+import PlatformLogo from "@/components/PlatformLogo";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import AffiliateCta from "@/components/AffiliateCta";
@@ -13,6 +14,7 @@ export default function LiveJasminReviewPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-8">
       <header className="space-y-3">
+        <PlatformLogo name="LiveJasmin" />
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">Platform guide</p>
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">LiveJasmin Live Cam Guide</h1>
         <p className="text-muted">Browse current rooms, use the available gender and category filters, and check each platform’s own terms before purchasing paid features.</p>
@@ -48,3 +50,4 @@ export default function LiveJasminReviewPage() {
     </article>
   );
 }
+

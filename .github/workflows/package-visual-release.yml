@@ -15,6 +15,10 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - name: Prepare platform logos
+        run: |
+          npm ci
+          bash ops/fetch-platform-logos.sh
       - name: Build and package
         run: |
           bash ops/package-release.sh "$RUNNER_TEMP/webcamsexsites-release"
@@ -23,5 +27,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "visual-seo-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites SEO release" --notes "Standalone production package with SEO metadata and header improvements."
+          gh release create "visual-logos-${GITHUB_SHA:0:12}" "$RUNNER_TEMP/webcamsexsites-visual.tar.gz" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WebcamSexSites logo release" --notes "Standalone production package with platform logos."
 

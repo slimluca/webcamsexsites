@@ -1,3 +1,4 @@
+import PlatformLogo from "@/components/PlatformLogo";
 import type { Metadata } from "next";
 import { getSiteBySlug } from "@/lib/affiliates";
 import { buildMetadata } from "@/lib/seo";
@@ -16,6 +17,7 @@ export default function ChaturbateReviewPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-8">
       <header className="space-y-3">
+        <PlatformLogo name="Chaturbate" />
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">
           Platform review
         </p>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PlatformLogo from "@/components/PlatformLogo";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -11,21 +12,21 @@ export const metadata: Metadata = buildMetadata({
 
 const platforms = [
   {
-    name: "Chaturbate",
+    name: "Chaturbate" as const,
     summary:
       "Create a Chaturbate account, then complete broadcaster registration and identity verification before streaming.",
     href: "https://chaturbate.com/in/?tour=NwNd&campaign=LnrJ2&track=default",
     label: "Start Chaturbate registration",
   },
   {
-    name: "BongaCams",
+    name: "BongaCams" as const,
     summary:
       "Apply to join BongaCams as a model. Review the platform’s current eligibility, identity checks and creator terms before applying.",
     href: "https://bongacash.com/model-ref?c=777510",
     label: "Register with BongaCams",
   },
   {
-    name: "LiveJasmin",
+    name: "LiveJasmin" as const,
     summary:
       "Apply through LiveJasmin’s creator sign-up page. The platform will guide you through its eligibility and verification steps.",
     href: "https://ctwmsg.com/?siteId=npc&pageName=signup&prm[refererid]=affil28",
@@ -55,6 +56,7 @@ export default function BecomeAModelPage() {
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
               <div className="max-w-2xl">
                 <div className="mb-2 flex flex-wrap items-center gap-2">
+                  <PlatformLogo name={platform.name} />
                   <h2 className="text-xl font-bold">{platform.name}</h2>
                   
                 </div>
@@ -102,3 +104,4 @@ export default function BecomeAModelPage() {
     </div>
   );
 }
+
